@@ -1,0 +1,3030 @@
+﻿[
+    {
+        "title":  "Inception",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Sci-Fi",
+                       "Action",
+                       "Thriller"
+                   ],
+        "director":  "Christopher Nolan",
+        "cast":  [
+                     "Leonardo DiCaprio",
+                     "Joseph Gordon-Levitt",
+                     "Elliot Page",
+                     "Tom Hardy"
+                 ],
+        "releaseYear":  2010,
+        "era":  "2010s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "148 mins",
+        "description":  "A thief who steals corporate secrets through dream-sharing technology is given the inverse task of planting an idea into the mind of a CEO.",
+        "rating":  8.8,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_.jpg",
+        "imdbId":  "tt1375666"
+    },
+    {
+        "title":  "Oppenheimer",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Biography",
+                       "Drama",
+                       "History"
+                   ],
+        "director":  "Christopher Nolan",
+        "cast":  [
+                     "Cillian Murphy",
+                     "Emily Blunt",
+                     "Matt Damon",
+                     "Robert Downey Jr."
+                 ],
+        "releaseYear":  2023,
+        "era":  "2020s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "180 mins",
+        "description":  "The story of American scientist J. Robert Oppenheimer and his role in the development of the atomic bomb during World War II.",
+        "rating":  8.9,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BN2JkMDc5MGQtZjg3YS00NmFiLWIyZmQtZTJmNTM5MjVmYTQ4XkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt15398776"
+    },
+    {
+        "title":  "Interstellar",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Sci-Fi",
+                       "Adventure",
+                       "Drama"
+                   ],
+        "director":  "Christopher Nolan",
+        "cast":  [
+                     "Matthew McConaughey",
+                     "Anne Hathaway",
+                     "Jessica Chastain",
+                     "Michael Caine"
+                 ],
+        "releaseYear":  2014,
+        "era":  "2010s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "169 mins",
+        "description":  "When Earth becomes uninhabitable in the future, a farmer and ex-NASA pilot is tasked to pilot a spacecraft along with a team of researchers through a wormhole.",
+        "rating":  8.7,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BYzdjMDAxZGItMjI2My00ODA1LTlkNzItOWFjMDU5ZDJlYWY3XkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0816692"
+    },
+    {
+        "title":  "The Dark Knight",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Action",
+                       "Crime",
+                       "Drama"
+                   ],
+        "director":  "Christopher Nolan",
+        "cast":  [
+                     "Christian Bale",
+                     "Heath Ledger",
+                     "Aaron Eckhart",
+                     "Gary Oldman"
+                 ],
+        "releaseYear":  2008,
+        "era":  "2000s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "152 mins",
+        "description":  "When the menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman must accept one of the greatest psychological tests of his ability to fight injustice.",
+        "rating":  9.0,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_.jpg",
+        "imdbId":  "tt0468569"
+    },
+    {
+        "title":  "Dunkirk",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Action",
+                       "History",
+                       "Drama"
+                   ],
+        "director":  "Christopher Nolan",
+        "cast":  [
+                     "Fionn Whitehead",
+                     "Tom Hardy",
+                     "Cillian Murphy",
+                     "Mark Rylance"
+                 ],
+        "releaseYear":  2017,
+        "era":  "2010s",
+        "country":  "UK",
+        "language":  "English",
+        "duration":  "106 mins",
+        "description":  "Allied soldiers from Belgium, the British Commonwealth and France are surrounded by the German Army and evacuated on civilian boats during a fierce battle in World War II.",
+        "rating":  7.8,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMTE0Mjg4MTMwMDZeQTJeQWpwZ15BbWU4MDAwMDQ1ODAy._V1_.jpg",
+        "imdbId":  "tt5013056"
+    },
+    {
+        "title":  "The Prestige",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Drama",
+                       "Mystery",
+                       "Sci-Fi"
+                   ],
+        "director":  "Christopher Nolan",
+        "cast":  [
+                     "Christian Bale",
+                     "Hugh Jackman",
+                     "Scarlett Johansson",
+                     "Michael Caine"
+                 ],
+        "releaseYear":  2006,
+        "era":  "2000s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "130 mins",
+        "description":  "After a tragic accident, two stage magicians in 1890s London engage in a battle to create the ultimate illusion while sacrificing everything they have to outwit each other.",
+        "rating":  8.5,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BM2Y0YmM5MWYtZTYzNi00ZjU5LTlmOGYtZDQ4ODQyMjAzNjQ2XkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0482571"
+    },
+    {
+        "title":  "Memento",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Mystery",
+                       "Thriller"
+                   ],
+        "director":  "Christopher Nolan",
+        "cast":  [
+                     "Guy Pearce",
+                     "Carrie-Anne Moss",
+                     "Joe Pantoliano"
+                 ],
+        "releaseYear":  2000,
+        "era":  "2000s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "113 mins",
+        "description":  "A man with short-term memory loss attempts to track down his wife\u0027s murderer using photographs and tattoos on his body.",
+        "rating":  8.4,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMGQ3Y2Q4NjktN2E4Ny00Y2Q2LTliZDUtZTNiNjRhY2I0NGIyXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0209144"
+    },
+    {
+        "title":  "Parasite",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Thriller",
+                       "Drama",
+                       "Comedy"
+                   ],
+        "director":  "Bong Joon-ho",
+        "cast":  [
+                     "Song Kang-ho",
+                     "Lee Sun-kyun",
+                     "Cho Yeo-jeong",
+                     "Choi Woo-shik"
+                 ],
+        "releaseYear":  2019,
+        "era":  "2010s",
+        "country":  "South Korea",
+        "language":  "Korean",
+        "duration":  "132 mins",
+        "description":  "Greed and class discrimination threaten the newly formed symbiotic relationship between the wealthy Park family and the destitute Kim clan.",
+        "rating":  8.5,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BYjk1Y2U4MjQtY2ZiNS00OWQyLWI3MmYtZWUwNmRjYWRiNWNhXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt6751668"
+    },
+    {
+        "title":  "Memories of Murder",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Crime",
+                       "Drama",
+                       "Mystery"
+                   ],
+        "director":  "Bong Joon-ho",
+        "cast":  [
+                     "Song Kang-ho",
+                     "Kim Sang-kyung",
+                     "Roe-ha Kim"
+                 ],
+        "releaseYear":  2003,
+        "era":  "2000s",
+        "country":  "South Korea",
+        "language":  "Korean",
+        "duration":  "131 mins",
+        "description":  "In 1986 South Korea, two unsuited detectives pursue the country\u0027s first serial killer amidst social turmoil.",
+        "rating":  8.1,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BYmRjOWE5NmMtYTdkYS00ODFlLWJiMTMtYzE2NDZlZjlkZDQ0XkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0353969"
+    },
+    {
+        "title":  "Oldboy",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Action",
+                       "Drama",
+                       "Mystery"
+                   ],
+        "director":  "Park Chan-wook",
+        "cast":  [
+                     "Choi Min-sik",
+                     "Yoo Ji-tae",
+                     "Kang Hye-jeong"
+                 ],
+        "releaseYear":  2003,
+        "era":  "2000s",
+        "country":  "South Korea",
+        "language":  "Korean",
+        "duration":  "120 mins",
+        "description":  "After being mysteriously kidnapped and imprisoned for fifteen years, Oh Dae-Su is released, only to find that he must find his captor in five days.",
+        "rating":  8.4,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMTAwNzNjYWItZmI0Ni00ZTcyLWIwNWMtZjlmNGMxZTEyYTJmXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0364569"
+    },
+    {
+        "title":  "Train to Busan",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Action",
+                       "Horror",
+                       "Thriller"
+                   ],
+        "director":  "Yeon Sang-ho",
+        "cast":  [
+                     "Gong Yoo",
+                     "Jung Yu-mi",
+                     "Ma Dong-seok"
+                 ],
+        "releaseYear":  2016,
+        "era":  "2010s",
+        "country":  "South Korea",
+        "language":  "Korean",
+        "duration":  "118 mins",
+        "description":  "While a zombie virus breaks out in South Korea, passengers struggle to survive on the bullet train from Seoul to Busan.",
+        "rating":  7.6,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BODA3OTM4NWQtMjU1OS00NzA2LTlhZDAtYjU2YjM5MWUxNTdiXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt5700672"
+    },
+    {
+        "title":  "Pulp Fiction",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Crime",
+                       "Drama"
+                   ],
+        "director":  "Quentin Tarantino",
+        "cast":  [
+                     "John Travolta",
+                     "Samuel L. Jackson",
+                     "Uma Thurman",
+                     "Bruce Willis"
+                 ],
+        "releaseYear":  1994,
+        "era":  "1990s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "154 mins",
+        "description":  "The lives of two mob hitmen, a boxer, a gangster and his wife, and a pair of diner bandits intertwine in four tales of violence and redemption.",
+        "rating":  8.9,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BYTViYTE3ZGQtNDBlMC00ZTAyLTkyODMtZGRiZDg0MjA2YThkXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0110912"
+    },
+    {
+        "title":  "Django Unchained",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Drama",
+                       "Western",
+                       "Action"
+                   ],
+        "director":  "Quentin Tarantino",
+        "cast":  [
+                     "Jamie Foxx",
+                     "Christoph Waltz",
+                     "Leonardo DiCaprio",
+                     "Kerry Washington"
+                 ],
+        "releaseYear":  2012,
+        "era":  "2010s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "165 mins",
+        "description":  "With the help of a German bounty-hunter, a freed slave sets out to rescue his wife from a brutal Mississippi plantation owner.",
+        "rating":  8.5,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMjIyNTQ5NjQ1OV5BMl5BanBnXkFtZTcwODg1MDU4OA@@._V1_.jpg",
+        "imdbId":  "tt1853728"
+    },
+    {
+        "title":  "Inglourious Basterds",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Adventure",
+                       "Drama",
+                       "War"
+                   ],
+        "director":  "Quentin Tarantino",
+        "cast":  [
+                     "Brad Pitt",
+                     "Diane Kruger",
+                     "Christoph Waltz",
+                     "Michael Fassbender"
+                 ],
+        "releaseYear":  2009,
+        "era":  "2000s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "153 mins",
+        "description":  "In Nazi-occupied France during World War II, a plan to assassinate Nazi leaders by a group of Jewish U.S. soldiers coincides with a theatre owner\u0027s vengeful plans.",
+        "rating":  8.4,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BODZhMWJlNjYtNDExNC00MTIzLTllM2ItOGQ2NGVjNDQ3MzkzXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0361748"
+    },
+    {
+        "title":  "The Shawshank Redemption",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Drama",
+                       "Crime"
+                   ],
+        "director":  "Frank Darabont",
+        "cast":  [
+                     "Tim Robbins",
+                     "Morgan Freeman",
+                     "Bob Gunton",
+                     "William Sadler"
+                 ],
+        "releaseYear":  1994,
+        "era":  "1990s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "142 mins",
+        "description":  "Over the course of several years, two convicts form a friendship, seeking consolation and, eventually, redemption through basic compassion.",
+        "rating":  9.3,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMDAyY2FhYjctNDc5OS00MDNlLThiMGUtY2UxYWVkNGY2ZjljXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0111161"
+    },
+    {
+        "title":  "The Godfather",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Crime",
+                       "Drama"
+                   ],
+        "director":  "Francis Ford Coppola",
+        "cast":  [
+                     "Marlon Brando",
+                     "Al Pacino",
+                     "James Caan",
+                     "Robert Duvall"
+                 ],
+        "releaseYear":  1972,
+        "era":  "Classic",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "175 mins",
+        "description":  "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant youngest son.",
+        "rating":  9.2,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BNGEwYjgwOGQtYjg5ZS00Njc1LTk2ZGEtM2QwZWQ2NjdhZTE5XkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0068646"
+    },
+    {
+        "title":  "The Godfather Part II",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Crime",
+                       "Drama"
+                   ],
+        "director":  "Francis Ford Coppola",
+        "cast":  [
+                     "Al Pacino",
+                     "Robert De Niro",
+                     "Robert Duvall",
+                     "Diane Keaton"
+                 ],
+        "releaseYear":  1974,
+        "era":  "Classic",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "202 mins",
+        "description":  "The early life and career of Vito Corleone in 1920s New York City is portrayed, while his son, Michael, expands the family syndicate across Nevada and Cuba.",
+        "rating":  9.0,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMDIxMzBlZDktZjMxNy00ZGI4LTgxNDEtYWRlNzRjMjJmOGQ1XkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0071562"
+    },
+    {
+        "title":  "Fight Club",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Drama",
+                       "Thriller"
+                   ],
+        "director":  "David Fincher",
+        "cast":  [
+                     "Brad Pitt",
+                     "Edward Norton",
+                     "Helena Bonham Carter"
+                 ],
+        "releaseYear":  1999,
+        "era":  "1990s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "139 mins",
+        "description":  "An insomniac office worker and a devil-may-care soap maker form an underground fight club that evolves into much more.",
+        "rating":  8.8,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BOTgyOGQ1NDItNGU3Ny00MjU3LTg2YWEtNmEyYjBiMjI1Y2M5XkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0137523"
+    },
+    {
+        "title":  "Se7en",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Crime",
+                       "Drama",
+                       "Mystery"
+                   ],
+        "director":  "David Fincher",
+        "cast":  [
+                     "Morgan Freeman",
+                     "Brad Pitt",
+                     "Kevin Spacey",
+                     "Gwyneth Paltrow"
+                 ],
+        "releaseYear":  1995,
+        "era":  "1990s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "127 mins",
+        "description":  "Two detectives, a rookie and a veteran, hunt a serial killer who uses the seven deadly sins as his motives.",
+        "rating":  8.6,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BY2IzNzMxZjctZjUxZi00YzAxLTk3ZjMtODFjODdhMDU5NDM1XkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0114369"
+    },
+    {
+        "title":  "The Social Network",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Biography",
+                       "Drama"
+                   ],
+        "director":  "David Fincher",
+        "cast":  [
+                     "Jesse Eisenberg",
+                     "Andrew Garfield",
+                     "Justin Timberlake"
+                 ],
+        "releaseYear":  2010,
+        "era":  "2010s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "120 mins",
+        "description":  "As Harvard student Mark Zuckerberg creates the social networking site that would become known as Facebook, he is sued by the twins who claimed he stole their idea.",
+        "rating":  7.8,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMjlkNTE5ZTUtNGEwNy00MGVhLThmZjMtZjU1NDE5Zjk1NDZkXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt1285016"
+    },
+    {
+        "title":  "Gone Girl",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Drama",
+                       "Mystery",
+                       "Thriller"
+                   ],
+        "director":  "David Fincher",
+        "cast":  [
+                     "Ben Affleck",
+                     "Rosamund Pike",
+                     "Neil Patrick Harris"
+                 ],
+        "releaseYear":  2014,
+        "era":  "2010s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "149 mins",
+        "description":  "With his wife\u0027s disappearance having become the focus of an intense media circus, a man sees the spotlight turned on him when it\u0027s suspected that he may not be innocent.",
+        "rating":  8.1,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMTk0MDQ3MzAzOV5BMl5BanBnXkFtZTgwNzU1NzE3MjE@._V1_.jpg",
+        "imdbId":  "tt2267998"
+    },
+    {
+        "title":  "Dune: Part Two",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Sci-Fi",
+                       "Adventure",
+                       "Action"
+                   ],
+        "director":  "Denis Villeneuve",
+        "cast":  [
+                     "TimothÃ©e Chalamet",
+                     "Zendaya",
+                     "Rebecca Ferguson",
+                     "Javier Bardem"
+                 ],
+        "releaseYear":  2024,
+        "era":  "2020s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "166 mins",
+        "description":  "Paul Atreides unites with Chani and the Fremen while seeking revenge against the conspirators who destroyed his family on the desert planet Arrakis.",
+        "rating":  8.6,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BNTc0YmQxMjEtODI5MC00NjFiLTlkMWUtOGQ5NjFmYWUyZGJhXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt15239678"
+    },
+    {
+        "title":  "Dune",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Sci-Fi",
+                       "Adventure",
+                       "Drama"
+                   ],
+        "director":  "Denis Villeneuve",
+        "cast":  [
+                     "TimothÃ©e Chalamet",
+                     "Rebecca Ferguson",
+                     "Oscar Isaac",
+                     "Josh Brolin"
+                 ],
+        "releaseYear":  2021,
+        "era":  "2020s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "155 mins",
+        "description":  "A noble family becomes embroiled in a war for control over the galaxy\u0027s most valuable asset while its heir becomes troubled by visions of a dark future.",
+        "rating":  8.0,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BNWIyNmU5MGYtZDZmNi00ZjAwLWJlYjgtZTc0ZGIxMDE4ZGYwXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt1160419"
+    },
+    {
+        "title":  "Blade Runner 2049",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Sci-Fi",
+                       "Mystery",
+                       "Action"
+                   ],
+        "director":  "Denis Villeneuve",
+        "cast":  [
+                     "Ryan Gosling",
+                     "Harrison Ford",
+                     "Ana de Armas",
+                     "Sylvia Hoeks"
+                 ],
+        "releaseYear":  2017,
+        "era":  "2010s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "164 mins",
+        "description":  "Young Blade Runner K\u0027s discovery of a long-buried secret leads him to track down former Blade Runner Rick Deckard, who\u0027s been missing for thirty years.",
+        "rating":  8.0,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BNzA1Njg4NzYxOV5BMl5BanBnXkFtZTgwODk5NjU3MzI@._V1_.jpg",
+        "imdbId":  "tt1856101"
+    },
+    {
+        "title":  "Arrival",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Sci-Fi",
+                       "Drama",
+                       "Mystery"
+                   ],
+        "director":  "Denis Villeneuve",
+        "cast":  [
+                     "Amy Adams",
+                     "Jeremy Renner",
+                     "Forest Whitaker"
+                 ],
+        "releaseYear":  2016,
+        "era":  "2010s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "116 mins",
+        "description":  "A linguist works with the military to communicate with alien lifeforms after twelve mysterious spacecraft appear around the world.",
+        "rating":  7.9,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMTExMzU0ODcxNDheQTJeQWpwZ15BbWU4MDE1OTI4MzAy._V1_.jpg",
+        "imdbId":  "tt2543164"
+    },
+    {
+        "title":  "Sicario",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Action",
+                       "Crime",
+                       "Drama"
+                   ],
+        "director":  "Denis Villeneuve",
+        "cast":  [
+                     "Emily Blunt",
+                     "Benicio Del Toro",
+                     "Josh Brolin"
+                 ],
+        "releaseYear":  2015,
+        "era":  "2010s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "121 mins",
+        "description":  "An idealistic FBI agent is enlisted by a government task force to aid in the escalating war against drugs at the border area between the U.S. and Mexico.",
+        "rating":  7.7,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMjA5NjM3NTk1M15BMl5BanBnXkFtZTgwMzg1MzU2NjE@._V1_.jpg",
+        "imdbId":  "tt3397884"
+    },
+    {
+        "title":  "Goodfellas",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Biography",
+                       "Crime",
+                       "Drama"
+                   ],
+        "director":  "Martin Scorsese",
+        "cast":  [
+                     "Robert De Niro",
+                     "Ray Liotta",
+                     "Joe Pesci",
+                     "Lorraine Bracco"
+                 ],
+        "releaseYear":  1990,
+        "era":  "1990s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "145 mins",
+        "description":  "The story of Henry Hill and his life in the mafia, covering his relationship with his wife and his mob partners over three decades.",
+        "rating":  8.7,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BN2E5NzI2ZGMtY2VjNi00YTRjLWI1MDUtZGY5OWU1MWJjZjRjXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0099685"
+    },
+    {
+        "title":  "The Departed",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Crime",
+                       "Drama",
+                       "Thriller"
+                   ],
+        "director":  "Martin Scorsese",
+        "cast":  [
+                     "Leonardo DiCaprio",
+                     "Matt Damon",
+                     "Jack Nicholson",
+                     "Mark Wahlberg"
+                 ],
+        "releaseYear":  2006,
+        "era":  "2000s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "151 mins",
+        "description":  "An undercover cop and a mole in the police force attempt to identify each other while infiltrating an Irish gang in South Boston.",
+        "rating":  8.5,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMTI1MTY2OTIxNV5BMl5BanBnXkFtZTYwNjQ4NjY3._V1_.jpg",
+        "imdbId":  "tt0407887"
+    },
+    {
+        "title":  "The Wolf of Wall Street",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Biography",
+                       "Comedy",
+                       "Crime"
+                   ],
+        "director":  "Martin Scorsese",
+        "cast":  [
+                     "Leonardo DiCaprio",
+                     "Jonah Hill",
+                     "Margot Robbie",
+                     "Matthew McConaughey"
+                 ],
+        "releaseYear":  2013,
+        "era":  "2010s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "180 mins",
+        "description":  "Based on the true story of Jordan Belfort, from his rise to a wealthy stock-broker living the high life to his fall involving crime and the federal government.",
+        "rating":  8.2,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMjIxMjgxNTk0MF5BMl5BanBnXkFtZTgwNjIyOTg2MDE@._V1_.jpg",
+        "imdbId":  "tt0993846"
+    },
+    {
+        "title":  "Shutter Island",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Mystery",
+                       "Thriller"
+                   ],
+        "director":  "Martin Scorsese",
+        "cast":  [
+                     "Leonardo DiCaprio",
+                     "Mark Ruffalo",
+                     "Ben Kingsley",
+                     "Michelle Williams"
+                 ],
+        "releaseYear":  2010,
+        "era":  "2010s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "138 mins",
+        "description":  "In 1954, a U.S. Marshal investigates the disappearance of a murderer who escaped from a hospital for the criminally insane.",
+        "rating":  8.2,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BN2FjNWExYzEtY2YzOC00YjNlLTllMTQtNmIwM2Q1YzBhOWM1XkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt1130884"
+    },
+    {
+        "title":  "The Matrix",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Sci-Fi",
+                       "Action"
+                   ],
+        "director":  "Lana Wachowski",
+        "cast":  [
+                     "Keanu Reeves",
+                     "Laurence Fishburne",
+                     "Carrie-Anne Moss",
+                     "Hugo Weaving"
+                 ],
+        "releaseYear":  1999,
+        "era":  "1990s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "136 mins",
+        "description":  "When a beautiful stranger leads computer hacker Neo to a forbidding underworld, he discovers the shocking truth--the life he knows is the elaborate deception of an evil cyber-intelligence.",
+        "rating":  8.7,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BN2NmN2VhMTQtMDNiOS00NDlhLTliMjgtODE2ZTY0ODQyNDRhXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0133093"
+    },
+    {
+        "title":  "Gladiator",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Action",
+                       "Adventure",
+                       "Drama"
+                   ],
+        "director":  "Ridley Scott",
+        "cast":  [
+                     "Russell Crowe",
+                     "Joaquin Phoenix",
+                     "Connie Nielsen",
+                     "Oliver Reed"
+                 ],
+        "releaseYear":  2000,
+        "era":  "2000s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "155 mins",
+        "description":  "A former Roman General sets out to exact vengeance against the corrupt emperor who murdered his family and sent him into slavery.",
+        "rating":  8.5,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BYWQ4YmNjYjEtOWE1Zi00Y2U4LWI4NTAtMTU0MjkxNWQ1ZmJiXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0172495"
+    },
+    {
+        "title":  "Forrest Gump",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Drama",
+                       "Romance"
+                   ],
+        "director":  "Robert Zemeckis",
+        "cast":  [
+                     "Tom Hanks",
+                     "Robin Wright",
+                     "Gary Sinise"
+                 ],
+        "releaseYear":  1994,
+        "era":  "1990s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "142 mins",
+        "description":  "The history of the United States from the 1950s to the \u002770s unfolds from the perspective of an Alabama man with an IQ of 75.",
+        "rating":  8.8,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BNDYwNzVjMTItZmU5YS00YjQ5LTljYjgtMjY2NDVmYWMyNWFmXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0109830"
+    },
+    {
+        "title":  "Whiplash",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Drama",
+                       "Music"
+                   ],
+        "director":  "Damien Chazelle",
+        "cast":  [
+                     "Miles Teller",
+                     "J.K. Simmons",
+                     "Paul Reiser"
+                 ],
+        "releaseYear":  2014,
+        "era":  "2010s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "106 mins",
+        "description":  "A promising young drummer enrolls at a cut-throat music conservatory where his dreams of greatness are mentored by an instructor who will stop at nothing to realize a student\u0027s potential.",
+        "rating":  8.5,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMDFjOWFkYzktYzhhMC00NmYyLTkwY2EtYjViMDhmNzg0OGFkXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt2582802"
+    },
+    {
+        "title":  "La La Land",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Comedy",
+                       "Drama",
+                       "Music"
+                   ],
+        "director":  "Damien Chazelle",
+        "cast":  [
+                     "Ryan Gosling",
+                     "Emma Stone",
+                     "John Legend"
+                 ],
+        "releaseYear":  2016,
+        "era":  "2010s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "128 mins",
+        "description":  "While navigating their careers in Los Angeles, a pianist and an actress fall in love while attempting to reconcile their aspirations for the future.",
+        "rating":  8.0,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMDllYjliOTUtMDJjZC00ODIzLWJmNGMtOWI2NzQxMjA2NzdlXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt3783958"
+    },
+    {
+        "title":  "Spider-Man: Into the Spider-Verse",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Animation",
+                       "Action",
+                       "Adventure"
+                   ],
+        "director":  "Bob Persichetti",
+        "cast":  [
+                     "Shameik Moore",
+                     "Jake Johnson",
+                     "Hailee Steinfeld",
+                     "Mahershala Ali"
+                 ],
+        "releaseYear":  2018,
+        "era":  "2010s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "117 mins",
+        "description":  "Teen Miles Morales becomes the new Spider-Man and joins other Spider-Heroes from parallel dimensions to stop a threat to all reality.",
+        "rating":  8.4,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMjMwNDkxMTgzOF5BMl5BanBnXkFtZTgwNTkwNTQ3NjM@._V1_.jpg",
+        "imdbId":  "tt4633694"
+    },
+    {
+        "title":  "Spirited Away",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Animation",
+                       "Adventure",
+                       "Fantasy"
+                   ],
+        "director":  "Hayao Miyazaki",
+        "cast":  [
+                     "Rumi Hiiragi",
+                     "Miyu Irino",
+                     "Mari Natsuki"
+                 ],
+        "releaseYear":  2001,
+        "era":  "2000s",
+        "country":  "Japan",
+        "language":  "Japanese",
+        "duration":  "125 mins",
+        "description":  "During her family\u0027s move to the suburbs, a sullen 10-year-old girl wanders into a world ruled by gods, witches, and spirits.",
+        "rating":  8.6,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BNTEyNmEwOWUtYzkyOC00ZTQ4LTllZmUtMjk0Y2YwOGUzYjRiXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0245429"
+    },
+    {
+        "title":  "Your Name",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Animation",
+                       "Drama",
+                       "Fantasy"
+                   ],
+        "director":  "Makoto Shinkai",
+        "cast":  [
+                     "Ryunosuke Kamiki",
+                     "Mone Kamishiraishi",
+                     "Ryo Narita"
+                 ],
+        "releaseYear":  2016,
+        "era":  "2010s",
+        "country":  "Japan",
+        "language":  "Japanese",
+        "duration":  "106 mins",
+        "description":  "Two strangers find themselves linked in a bizarre way. When a connection forms, will distance be the only thing to keep them apart?",
+        "rating":  8.4,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMjI1ODZkYTgtYTY3Yy00ZTJkLWFkOTgtZDUyYWM4MzQwNjk0XkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt5311514"
+    },
+    {
+        "title":  "Princess Mononoke",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Animation",
+                       "Action",
+                       "Adventure"
+                   ],
+        "director":  "Hayao Miyazaki",
+        "cast":  [
+                     "Yoji Matsuda",
+                     "Yuriko Ishida",
+                     "Yuko Tanaka"
+                 ],
+        "releaseYear":  1997,
+        "era":  "1990s",
+        "country":  "Japan",
+        "language":  "Japanese",
+        "duration":  "134 mins",
+        "description":  "On a journey to find the cure for a Tatarigami\u0027s curse, Ashitaka finds himself in the middle of a war between the forest gods and Tatara, a mining colony.",
+        "rating":  8.4,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BZTcyN2Y0MDYtMGI1NC00MWQ1LWFhZGMtN2U4NTcxZGYyNjljXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0119698"
+    },
+    {
+        "title":  "Seven Samurai",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Action",
+                       "Drama"
+                   ],
+        "director":  "Akira Kurosawa",
+        "cast":  [
+                     "ToshirÃ´ Mifune",
+                     "Takashi Shimura",
+                     "Keiko Tsushima"
+                 ],
+        "releaseYear":  1954,
+        "era":  "Classic",
+        "country":  "Japan",
+        "language":  "Japanese",
+        "duration":  "207 mins",
+        "description":  "Farmers from a village exploited by bandits hire a veteran samurai for protection, who gathers six other samurai to join him.",
+        "rating":  8.6,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BZjliMWExOTMtZDQ3ZS00NWU3LWIyN2EtMjllNzk3ZTNlYzg4XkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0047478"
+    },
+    {
+        "title":  "3 Idiots",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Comedy",
+                       "Drama"
+                   ],
+        "director":  "Rajkumar Hirani",
+        "cast":  [
+                     "Aamir Khan",
+                     "Madhavan",
+                     "Sharman Joshi",
+                     "Kareena Kapoor"
+                 ],
+        "releaseYear":  2009,
+        "era":  "2000s",
+        "country":  "India",
+        "language":  "Hindi",
+        "duration":  "170 mins",
+        "description":  "Two friends search for their long-lost companion who inspired them to think independently, while revisiting their college days at a prestigious engineering institute.",
+        "rating":  8.4,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BNzc4ZWQ3NmYtODE0Ny00YTQ4LTlkZWItNTBkMGQ0MmUwMmJlXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt1187043"
+    },
+    {
+        "title":  "PK",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Comedy",
+                       "Drama",
+                       "Sci-Fi"
+                   ],
+        "director":  "Rajkumar Hirani",
+        "cast":  [
+                     "Aamir Khan",
+                     "Anushka Sharma",
+                     "Sushant Singh Rajput",
+                     "Boman Irani"
+                 ],
+        "releaseYear":  2014,
+        "era":  "2010s",
+        "country":  "India",
+        "language":  "Hindi",
+        "duration":  "153 mins",
+        "description":  "An innocent alien lands on Earth but loses his communication device. He meets a heartbroken reporter and challenges traditional dogmas and religious hypocrisy.",
+        "rating":  8.1,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMTYzOTE2NjkxN15BMl5BanBnXkFtZTgwMDgzMTg0MzE@._V1_.jpg",
+        "imdbId":  "tt2338151"
+    },
+    {
+        "title":  "Dangal",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Biography",
+                       "Drama",
+                       "Action"
+                   ],
+        "director":  "Nitesh Tiwari",
+        "cast":  [
+                     "Aamir Khan",
+                     "Fatima Sana Shaikh",
+                     "Sanya Malhotra"
+                 ],
+        "releaseYear":  2016,
+        "era":  "2010s",
+        "country":  "India",
+        "language":  "Hindi",
+        "duration":  "161 mins",
+        "description":  "Former wrestler Mahavir Singh Phogat and his two wrestler daughters struggle towards glory at the Commonwealth Games in the face of societal oppression.",
+        "rating":  8.3,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMTQ4MzQzMzM2Nl5BMl5BanBnXkFtZTgwMTQ1NzU3MDI@._V1_.jpg",
+        "imdbId":  "tt5074352"
+    },
+    {
+        "title":  "Taare Zameen Par",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Drama",
+                       "Family"
+                   ],
+        "director":  "Aamir Khan",
+        "cast":  [
+                     "Darsheel Safary",
+                     "Aamir Khan",
+                     "Tisca Chopra"
+                 ],
+        "releaseYear":  2007,
+        "era":  "2000s",
+        "country":  "India",
+        "language":  "Hindi",
+        "duration":  "165 mins",
+        "description":  "An eight-year-old boy is thought to be a lazy trouble-maker, until the new art teacher has the patience and compassion to discover the real problem behind his struggles.",
+        "rating":  8.3,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BZTI0ZGRiMDEtNGNjMS00MGU4LWI3OTktNzcxMDZmZTk3MTljXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0986264"
+    },
+    {
+        "title":  "RRR",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Action",
+                       "Drama"
+                   ],
+        "director":  "S.S. Rajamouli",
+        "cast":  [
+                     "N.T. Rama Rao Jr.",
+                     "Ram Charan",
+                     "Ajay Devgn",
+                     "Alia Bhatt"
+                 ],
+        "releaseYear":  2022,
+        "era":  "2020s",
+        "country":  "India",
+        "language":  "Hindi",
+        "duration":  "187 mins",
+        "description":  "A fearless revolutionary and an officer in the British force decide to join forces in a passionate journey against the tyrannical British rulers in 1920s India.",
+        "rating":  7.8,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BNWMwODYyMjQtMTczMi00NTQ1LWFkYjItMGJhMWRkY2E3NDAyXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt8178634"
+    },
+    {
+        "title":  "Baahubali 2: The Conclusion",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Action",
+                       "Drama",
+                       "Fantasy"
+                   ],
+        "director":  "S.S. Rajamouli",
+        "cast":  [
+                     "Prabhas",
+                     "Rana Daggubati",
+                     "Anushka Shetty",
+                     "Tamannaah"
+                 ],
+        "releaseYear":  2017,
+        "era":  "2010s",
+        "country":  "India",
+        "language":  "Hindi",
+        "duration":  "167 mins",
+        "description":  "When Shiva, the son of Bahubali, learns about his heritage, he begins to look for answers while attempting to claim his rightful place on the throne of Mahishmati.",
+        "rating":  8.2,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BNTRhYTlhZTgtYmMyYy00NWI4LTk4MzItOWM2YjBmYTg2OTI2XkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt4849438"
+    },
+    {
+        "title":  "Tumbbad",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Fantasy",
+                       "Horror",
+                       "Drama"
+                   ],
+        "director":  "Rahi Anil Barve",
+        "cast":  [
+                     "Sohum Shah",
+                     "Jyoti Malshe",
+                     "Anita Date"
+                 ],
+        "releaseYear":  2018,
+        "era":  "2010s",
+        "country":  "India",
+        "language":  "Hindi",
+        "duration":  "104 mins",
+        "description":  "A mythological story about a human who builds a shrine for Hastar, an ostracized deity of infinite wealth, leading to disastrous consequences spanning generations.",
+        "rating":  8.2,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BOTY0YzY3MTMtOWQ5Yi00ODY2LThhOGMtMzFlMjhlODcxOGU1XkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt8239946"
+    },
+    {
+        "title":  "Gangs of Wasseypur",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Action",
+                       "Comedy",
+                       "Crime"
+                   ],
+        "director":  "Anurag Kashyap",
+        "cast":  [
+                     "Manoj Bajpayee",
+                     "Nawazuddin Siddiqui",
+                     "Richa Chadha",
+                     "Huma Qureshi"
+                 ],
+        "releaseYear":  2012,
+        "era":  "2010s",
+        "country":  "India",
+        "language":  "Hindi",
+        "duration":  "321 mins",
+        "description":  "A clash between Sultan and Shahid Khan leads to the expulsion of Khan from Wasseypur, igniting a deadly feud that spans three generations.",
+        "rating":  8.2,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BNWQyMmJkYTItNDUyYS00MjgwLWFmYjUtOWQ1NmRjOGZlOTZhXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt1954470"
+    },
+    {
+        "title":  "Andhadhun",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Crime",
+                       "Comedy",
+                       "Thriller"
+                   ],
+        "director":  "Sriram Raghavan",
+        "cast":  [
+                     "Ayushmann Khurrana",
+                     "Tabu",
+                     "Radhika Apte"
+                 ],
+        "releaseYear":  2018,
+        "era":  "2010s",
+        "country":  "India",
+        "language":  "Hindi",
+        "duration":  "139 mins",
+        "description":  "A series of mysterious events changes the life of a blind pianist who must now report a crime that was committed right in front of him.",
+        "rating":  8.2,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BZjc5OWIzOTgtMmM2ZS00ZjZhLTkyZWItMTFjYTc0NWQ4NzhkXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt8952966"
+    },
+    {
+        "title":  "KGF: Chapter 2",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Action",
+                       "Crime",
+                       "Drama"
+                   ],
+        "director":  "Prashanth Neel",
+        "cast":  [
+                     "Yash",
+                     "Sanjay Dutt",
+                     "Raveena Tandon",
+                     "Srinidhi Shetty"
+                 ],
+        "releaseYear":  2022,
+        "era":  "2020s",
+        "country":  "India",
+        "language":  "Hindi",
+        "duration":  "168 mins",
+        "description":  "In the blood-soaked Kolar Gold Fields, Rocky\u0027s name strikes fear into his foes. While his allies look up to him, the government sees him as a threat to law and order.",
+        "rating":  8.3,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BZmQzZjVkZTUtYjI4ZC00ZDJmLWI0ZDUtZTFmMGM1Mzc5ZjIyXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt10698680"
+    },
+    {
+        "title":  "Kantara",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Action",
+                       "Adventure",
+                       "Drama"
+                   ],
+        "director":  "Rishab Shetty",
+        "cast":  [
+                     "Rishab Shetty",
+                     "Kishore Kumar G.",
+                     "Achyuth Kumar"
+                 ],
+        "releaseYear":  2022,
+        "era":  "2020s",
+        "country":  "India",
+        "language":  "Hindi",
+        "duration":  "148 mins",
+        "description":  "When greed paves the way for betrayal, wrath, and illusion, a young tribal man embodies the ancestral spirit of Daiva to protect his village land.",
+        "rating":  8.2,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BY2VkZjk5ZjMtM2ExOS00ZDA1LTg1ZDEtYTliNGZiYTc4ZWZiXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt15327088"
+    },
+    {
+        "title":  "AmÃ©lie",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Comedy",
+                       "Romance"
+                   ],
+        "director":  "Jean-Pierre Jeunet",
+        "cast":  [
+                     "Audrey Tautou",
+                     "Mathieu Kassovitz",
+                     "Rufus"
+                 ],
+        "releaseYear":  2001,
+        "era":  "2000s",
+        "country":  "France",
+        "language":  "French",
+        "duration":  "122 mins",
+        "description":  "AmÃ©lie is an innocent and naive girl in Paris with her own sense of justice. She decides to help those around her and, along the way, discovers love.",
+        "rating":  8.3,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BOTNmYzY0MWQtZGZmNy00Y2Y4LWFmMDQtMTZjYTdiYzEwZGQ2XkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0211915"
+    },
+    {
+        "title":  "The Intouchables",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Biography",
+                       "Comedy",
+                       "Drama"
+                   ],
+        "director":  "Olivier Nakache",
+        "cast":  [
+                     "FranÃ§ois Cluzet",
+                     "Omar Sy",
+                     "Anne Le Ny"
+                 ],
+        "releaseYear":  2011,
+        "era":  "2010s",
+        "country":  "France",
+        "language":  "French",
+        "duration":  "112 mins",
+        "description":  "After he becomes a quadriplegic from a paragliding accident, an aristocrat hires a young man from the projects to be his caregiver.",
+        "rating":  8.5,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMTYxNDA3MDQwNl5BMl5BanBnXkFtZTcwNTU4Mzc1Nw@@._V1_.jpg",
+        "imdbId":  "tt1675434"
+    },
+    {
+        "title":  "Life is Beautiful",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Comedy",
+                       "Drama",
+                       "Romance"
+                   ],
+        "director":  "Roberto Benigni",
+        "cast":  [
+                     "Roberto Benigni",
+                     "Nicoletta Braschi",
+                     "Giorgio Cantarini"
+                 ],
+        "releaseYear":  1997,
+        "era":  "1990s",
+        "country":  "Italy",
+        "language":  "Italian",
+        "duration":  "116 mins",
+        "description":  "When an open-minded Jewish waiter and his son become victims of the Holocaust, he uses a perfect mixture of will, humor, and imagination to protect his son.",
+        "rating":  8.6,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BZTBhOGYzZjQtYzE0Mi00MGIwLWE0MWYtNzMxNTM2OTFkM2NjXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0118799"
+    },
+    {
+        "title":  "Pan\u0027s Labyrinth",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Drama",
+                       "Fantasy",
+                       "War"
+                   ],
+        "director":  "Guillermo del Toro",
+        "cast":  [
+                     "Ivana Baquero",
+                     "Sergi LÃ³pez",
+                     "Maribel VerdÃº"
+                 ],
+        "releaseYear":  2006,
+        "era":  "2000s",
+        "country":  "Spain",
+        "language":  "Spanish",
+        "duration":  "118 mins",
+        "description":  "In the Falangist Spain of 1944, the bookish young stepdaughter of a sadistic army officer escapes into an eerie but captivating fantasy world.",
+        "rating":  8.2,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BOTc1NTAxMWItMWFlNy00MmU2LTkwMTMtNzMwOTg5OTQ5YTFiXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0457430"
+    },
+    {
+        "title":  "City of God",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Crime",
+                       "Drama"
+                   ],
+        "director":  "Fernando Meirelles",
+        "cast":  [
+                     "Alexandre Rodrigues",
+                     "Leandro Firmino",
+                     "Phellipe Haagensen"
+                 ],
+        "releaseYear":  2002,
+        "era":  "2000s",
+        "country":  "Brazil",
+        "language":  "Portuguese",
+        "duration":  "130 mins",
+        "description":  "In the slums of Rio, two kids\u0027 paths diverge as one struggles to become a photographer and the other a kingpin.",
+        "rating":  8.6,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BYjY4NGI5OTUtY2ZlZS00Zjk4LTk5N2MtN2JmYWVjNGNmMGRlXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0317248"
+    },
+    {
+        "title":  "Stranger Things",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Sci-Fi",
+                       "Horror",
+                       "Drama"
+                   ],
+        "director":  "The Duffer Brothers",
+        "cast":  [
+                     "Millie Bobby Brown",
+                     "Finn Wolfhard",
+                     "Winona Ryder",
+                     "David Harbour"
+                 ],
+        "releaseYear":  2016,
+        "era":  "2010s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "4 Seasons",
+        "description":  "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces and one strange little girl.",
+        "rating":  8.7,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMjEzMDAxOTUyMV5BMl5BanBnXkFtZTgwNzAxMzYzOTE@._V1_.jpg",
+        "imdbId":  "tt4574334"
+    },
+    {
+        "title":  "Breaking Bad",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Crime",
+                       "Drama",
+                       "Thriller"
+                   ],
+        "director":  "Vince Gilligan",
+        "cast":  [
+                     "Bryan Cranston",
+                     "Aaron Paul",
+                     "Anna Gunn",
+                     "Dean Norris"
+                 ],
+        "releaseYear":  2008,
+        "era":  "2000s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "5 Seasons",
+        "description":  "A chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine with a former student to secure his family\u0027s future.",
+        "rating":  9.5,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMzU5ZGYzNmQtMTdhYy00OGRiLTg0NmQtYjVjNzliZTg1ZGE4XkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0903747"
+    },
+    {
+        "title":  "Better Call Saul",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Crime",
+                       "Drama"
+                   ],
+        "director":  "Vince Gilligan",
+        "cast":  [
+                     "Bob Odenkirk",
+                     "Rhea Seehorn",
+                     "Jonathan Banks",
+                     "Giancarlo Esposito"
+                 ],
+        "releaseYear":  2015,
+        "era":  "2010s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "6 Seasons",
+        "description":  "The trials and tribulations of criminal lawyer Jimmy McGill in the years leading up to his fateful run-in with Walter White and Jesse Pinkman.",
+        "rating":  9.0,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMTAxOTQ0MjUzMzJeQTJeQWpwZ15BbWU4MDY0NTAxNzMx._V1_.jpg",
+        "imdbId":  "tt3032476"
+    },
+    {
+        "title":  "Dark",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Sci-Fi",
+                       "Mystery",
+                       "Crime"
+                   ],
+        "director":  "Baran bo Odar",
+        "cast":  [
+                     "Louis Hofmann",
+                     "Oliver Masucci",
+                     "JÃ¶rdis Triebel",
+                     "Maja SchÃ¶ne"
+                 ],
+        "releaseYear":  2017,
+        "era":  "2010s",
+        "country":  "Germany",
+        "language":  "German",
+        "duration":  "3 Seasons",
+        "description":  "A family saga with a supernatural twist, set in a German town where the disappearance of two young children exposes the double lives and fractured relationships among four families across time.",
+        "rating":  8.7,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMTUzNjQ2MTY5NV5BMl5BanBnXkFtZTgwOTAzNTQxNDM@._V1_.jpg",
+        "imdbId":  "tt5753856"
+    },
+    {
+        "title":  "Squid Game",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Thriller",
+                       "Drama",
+                       "Mystery"
+                   ],
+        "director":  "Hwang Dong-hyuk",
+        "cast":  [
+                     "Lee Jung-jae",
+                     "Park Hae-soo",
+                     "Wi Ha-joon",
+                     "HoYeon Jung"
+                 ],
+        "releaseYear":  2021,
+        "era":  "2020s",
+        "country":  "South Korea",
+        "language":  "Korean",
+        "duration":  "2 Seasons",
+        "description":  "Hundreds of cash-strapped players accept a strange invitation to compete in children\u0027s games with tempting rewards and deadly high stakes.",
+        "rating":  8.0,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMDcxYjg1OTctYmUxZi00ZjhjLWIwNTMtNmI2M2Y4OTU1YWU2XkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt10919420"
+    },
+    {
+        "title":  "Chernobyl",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Drama",
+                       "History",
+                       "Thriller"
+                   ],
+        "director":  "Johan Renck",
+        "cast":  [
+                     "Jared Harris",
+                     "Stellan SkarsgÃ¥rd",
+                     "Emily Watson",
+                     "Paul Ritter"
+                 ],
+        "releaseYear":  2019,
+        "era":  "2010s",
+        "country":  "UK",
+        "language":  "English",
+        "duration":  "1 Season",
+        "description":  "In April 1986, an explosion at the Chernobyl nuclear power plant in the Soviet Union becomes one of the world\u0027s worst man-made catastrophes.",
+        "rating":  9.3,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BNzU0OTI4YTQtNGQ1ZS00ZjA4LTg3MTMtZjkyZWNjN2RiZDJmXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt8462634"
+    },
+    {
+        "title":  "The Last of Us",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Sci-Fi",
+                       "Drama",
+                       "Adventure"
+                   ],
+        "director":  "Craig Mazin",
+        "cast":  [
+                     "Pedro Pascal",
+                     "Bella Ramsey",
+                     "Gabriel Luna",
+                     "Anna Torv"
+                 ],
+        "releaseYear":  2023,
+        "era":  "2020s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "1 Season",
+        "description":  "After a global pandemic destroys civilization, a hardened survivor takes charge of a 14-year-old girl who may be humanity\u0027s last hope.",
+        "rating":  8.7,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BYWI3ODJlMzktY2U5NC00ZjdlLWE1MGItNWQxZDk3NWNjN2RhXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt3581920"
+    },
+    {
+        "title":  "Money Heist (La Casa de Papel)",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Crime",
+                       "Thriller",
+                       "Action"
+                   ],
+        "director":  "Ãlex Pina",
+        "cast":  [
+                     "Ãlvaro Morte",
+                     "Ãšrsula CorberÃ³",
+                     "Itziar ItuÃ±o",
+                     "Pedro Alonso"
+                 ],
+        "releaseYear":  2017,
+        "era":  "2010s",
+        "country":  "Spain",
+        "language":  "Spanish",
+        "duration":  "5 Seasons",
+        "description":  "An unusual group of robbers attempt to carry out the most perfect robbery in Spanish history - stealing 2.4 billion euros from the Royal Mint of Spain.",
+        "rating":  8.2,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BODdiNWI5ZjgtY2RhZi00ODlmLTkyNDEtMzIyMTEyZDE2ZjNjXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt6468322"
+    },
+    {
+        "title":  "Sacred Games",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Crime",
+                       "Thriller",
+                       "Drama"
+                   ],
+        "director":  "Anurag Kashyap",
+        "cast":  [
+                     "Saif Ali Khan",
+                     "Nawazuddin Siddiqui",
+                     "Radhika Apte",
+                     "Pankaj Tripathi"
+                 ],
+        "releaseYear":  2018,
+        "era":  "2010s",
+        "country":  "India",
+        "language":  "Hindi",
+        "duration":  "2 Seasons",
+        "description":  "A link in their pasts leads an honest cop to a fugitive gang boss, whose cryptic warning spurs the officer on a quest to save Mumbai from cataclysm.",
+        "rating":  8.5,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BN2EyODc1MDAtNTg0ZC00MjRhLTg1NzctM2NjYTlmOGMwYWNiXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt6077448"
+    },
+    {
+        "title":  "Mirzapur",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Action",
+                       "Crime",
+                       "Drama"
+                   ],
+        "director":  "Karan Anshuman",
+        "cast":  [
+                     "Pankaj Tripathi",
+                     "Ali Fazal",
+                     "Divyenndu",
+                     "Shweta Tripathi"
+                 ],
+        "releaseYear":  2018,
+        "era":  "2010s",
+        "country":  "India",
+        "language":  "Hindi",
+        "duration":  "3 Seasons",
+        "description":  "A shocking incident at a wedding procession ignites a series of events entangling two families in the lawless city of Mirzapur ruled by carpet baron Akhandanand Tripathi.",
+        "rating":  8.5,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BZTFjMzMxZTUtYTMyNy00OWNhLTk4ODQtNGI1NjI1NjJhMzc3XkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt6473300"
+    },
+    {
+        "title":  "Game of Thrones",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Fantasy",
+                       "Action",
+                       "Drama",
+                       "Adventure"
+                   ],
+        "director":  "David Benioff",
+        "cast":  [
+                     "Emilia Clarke",
+                     "Kit Harington",
+                     "Peter Dinklage",
+                     "Lena Headey"
+                 ],
+        "releaseYear":  2011,
+        "era":  "2010s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "8 Seasons",
+        "description":  "Nine noble families fight for control over the lands of Westeros, while an ancient enemy returns after being dormant for millennia.",
+        "rating":  9.2,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BNGYxOGJkMjItZjVkZC00OGEzLWExNjktOTZmNGZhZmRlMTk2XkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0944947"
+    },
+    {
+        "title":  "House of the Dragon",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Fantasy",
+                       "Action",
+                       "Drama"
+                   ],
+        "director":  "Ryan J. Condal",
+        "cast":  [
+                     "Matt Smith",
+                     "Emma D\u0027Arcy",
+                     "Olivia Cooke",
+                     "Rhys Ifans"
+                 ],
+        "releaseYear":  2022,
+        "era":  "2020s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "2 Seasons",
+        "description":  "An internal succession war within House Targaryen at the height of its power, 172 years before the birth of Daenerys Targaryen.",
+        "rating":  8.4,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BOWU2ZDA0M2EtNWEyYy00MWUwLWI4NjAtYzkxMDFjYzZkNGFiXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt11198330"
+    },
+    {
+        "title":  "Succession",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Drama"
+                   ],
+        "director":  "Jesse Armstrong",
+        "cast":  [
+                     "Brian Cox",
+                     "Jeremy Strong",
+                     "Sarah Snook",
+                     "Kieran Culkin"
+                 ],
+        "releaseYear":  2018,
+        "era":  "2010s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "4 Seasons",
+        "description":  "The Roy family is known for controlling the biggest media and entertainment company in the world. However, their world changes when their aging father steps down from the company.",
+        "rating":  8.9,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BYTY4YTVkY2QtMjRmOS00YzliLWIxOWQtMTdkOTVkN2UzODNmXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt7660850"
+    },
+    {
+        "title":  "The Sopranos",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Crime",
+                       "Drama"
+                   ],
+        "director":  "David Chase",
+        "cast":  [
+                     "James Gandolfini",
+                     "Lorraine Bracco",
+                     "Edie Falco",
+                     "Michael Imperioli"
+                 ],
+        "releaseYear":  1999,
+        "era":  "1990s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "6 Seasons",
+        "description":  "New Jersey mob boss Tony Soprano deals with personal and professional issues in his home and business life that affect his mental state, leading him to seek professional psychiatric counseling.",
+        "rating":  9.2,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BZjYwNWQwOTMtMzYwOS00NTcxLWFhNTYtNGQ4YjdmYTcyNDFkXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0141842"
+    },
+    {
+        "title":  "The Wire",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Crime",
+                       "Drama",
+                       "Thriller"
+                   ],
+        "director":  "David Simon",
+        "cast":  [
+                     "Dominic West",
+                     "Lance Reddick",
+                     "Sonja Sohn",
+                     "Idris Elba"
+                 ],
+        "releaseYear":  2002,
+        "era":  "2000s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "5 Seasons",
+        "description":  "The Baltimore drug scene, as seen through the eyes of drug dealers and law enforcement.",
+        "rating":  9.3,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BYjIxZTMwZmUtOTUzYS00YmU2LWJhNDAtNzA2NDg0NDA0MjVkXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0306414"
+    },
+    {
+        "title":  "Sherlock",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Crime",
+                       "Drama",
+                       "Mystery"
+                   ],
+        "director":  "Mark Gatiss",
+        "cast":  [
+                     "Benedict Cumberbatch",
+                     "Martin Freeman",
+                     "Una Stubbs",
+                     "Rupert Graves"
+                 ],
+        "releaseYear":  2010,
+        "era":  "2010s",
+        "country":  "UK",
+        "language":  "English",
+        "duration":  "4 Seasons",
+        "description":  "A modern update finds the famous sleuth and his doctor partner solving crime in 21st century London.",
+        "rating":  9.1,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMjRhZDdjMDYtMTg5Yy00NGI4LWI3ZDgtYjNkNDc4MzJkNDRjXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt1475582"
+    },
+    {
+        "title":  "Peaky Blinders",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Crime",
+                       "Drama"
+                   ],
+        "director":  "Steven Knight",
+        "cast":  [
+                     "Cillian Murphy",
+                     "Paul Anderson",
+                     "Helen McCrory",
+                     "Tom Hardy"
+                 ],
+        "releaseYear":  2013,
+        "era":  "2010s",
+        "country":  "UK",
+        "language":  "English",
+        "duration":  "6 Seasons",
+        "description":  "A gangster family epic set in 1900s England, centering on a gang who sew razor blades in the peaks of their caps, and their fierce boss Tommy Shelby.",
+        "rating":  8.8,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BOGM0NGY3ZmItOGE2ZC00OWIxLTk0N2EtZWY4Yzg3ZDlhNGI3XkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt2442560"
+    },
+    {
+        "title":  "True Detective",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Crime",
+                       "Drama",
+                       "Mystery"
+                   ],
+        "director":  "Nic Pizzolatto",
+        "cast":  [
+                     "Matthew McConaughey",
+                     "Woody Harrelson",
+                     "Michelle Monaghan",
+                     "Mahershala Ali"
+                 ],
+        "releaseYear":  2014,
+        "era":  "2010s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "4 Seasons",
+        "description":  "Seasonal anthology series in which police investigations unearth the personal and professional secrets of those involved, both within and outside the law.",
+        "rating":  8.9,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BYjgwYzA1NWMtNDYyZi00ZGQyLWI5NTktMDYwZjE2OTIwZWEwXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt2356777"
+    },
+    {
+        "title":  "Mindhunter",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Crime",
+                       "Drama",
+                       "Mystery"
+                   ],
+        "director":  "Joe Penhall",
+        "cast":  [
+                     "Jonathan Groff",
+                     "Holt McCallany",
+                     "Anna Torv"
+                 ],
+        "releaseYear":  2017,
+        "era":  "2010s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "2 Seasons",
+        "description":  "In the late 1970s, two FBI agents expand criminal science by delving into the psychology of murder through uneasy interviews with imprisoned serial killers.",
+        "rating":  8.6,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BYTk4NDA4MGMtNjliOC00MjExLWI1YzctOTc4NWIxM2I1YjM5XkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt5290382"
+    },
+    {
+        "title":  "Narcos",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Biography",
+                       "Crime",
+                       "Drama"
+                   ],
+        "director":  "Carlo Bernard",
+        "cast":  [
+                     "Pedro Pascal",
+                     "Wagner Moura",
+                     "Boyd Holbrook"
+                 ],
+        "releaseYear":  2015,
+        "era":  "2010s",
+        "country":  "USA",
+        "language":  "Spanish",
+        "duration":  "3 Seasons",
+        "description":  "A chronicled look at the criminal exploits of Colombian drug lord Pablo Escobar, as well as the many other drug kingpins who plagued the country through the years.",
+        "rating":  8.8,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BNzQwOTcwMzIwN15BMl5BanBnXkFtZTgwMjYxMTA0NjE@._V1_.jpg",
+        "imdbId":  "tt2707408"
+    },
+    {
+        "title":  "The Boys",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Action",
+                       "Comedy",
+                       "Sci-Fi"
+                   ],
+        "director":  "Eric Kripke",
+        "cast":  [
+                     "Karl Urban",
+                     "Jack Quaid",
+                     "Antony Starr",
+                     "Erin Moriarty"
+                 ],
+        "releaseYear":  2019,
+        "era":  "2010s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "4 Seasons",
+        "description":  "A fun and irreverent take on what happens when superheroes, who are as popular as celebrities and revered as gods, abuse their superpowers rather than use them for good.",
+        "rating":  8.7,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BZjU4OWNiYzQtMzc1NS00NjZlLTgyYTctZWY4ZmEzMTkxYjA4XkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt1190634"
+    },
+    {
+        "title":  "Severance",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Drama",
+                       "Mystery",
+                       "Sci-Fi"
+                   ],
+        "director":  "Dan Erickson",
+        "cast":  [
+                     "Adam Scott",
+                     "Zach Cherry",
+                     "Britt Lower",
+                     "Patricia Arquette"
+                 ],
+        "releaseYear":  2022,
+        "era":  "2020s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "1 Season",
+        "description":  "Mark leads a team of office workers whose memories have been surgically divided between their work and personal lives. When a mysterious colleague appears outside of work, it begins a journey to discover the truth about their jobs.",
+        "rating":  8.7,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BZDI5YzJhODQtMzQyNy00YWNmLWIxMjUtNDBjNjA5YWRjMzExXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt11280740"
+    },
+    {
+        "title":  "Arcane",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Animation",
+                       "Action",
+                       "Adventure"
+                   ],
+        "director":  "Christian Linke",
+        "cast":  [
+                     "Hailee Steinfeld",
+                     "Ella Purnell",
+                     "Kevin Alejandro"
+                 ],
+        "releaseYear":  2021,
+        "era":  "2020s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "2 Seasons",
+        "description":  "Set in the utopian region of Piltover and the oppressed underground of Zaun, the story follows the origins of two iconic League champions-and the power that will tear them apart.",
+        "rating":  9.0,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BYjA2NzhlMDItNWRmZC00MzRjLWE3ZjAtZjBlZDAwOWY2ODdjXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt11126994"
+    },
+    {
+        "title":  "Attack on Titan",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Animation",
+                       "Action",
+                       "Adventure"
+                   ],
+        "director":  "TetsurÃ´ Araki",
+        "cast":  [
+                     "YÃ»ki Kaji",
+                     "Yui Ishikawa",
+                     "Marina Inoue",
+                     "Hiroshi Kamiya"
+                 ],
+        "releaseYear":  2013,
+        "era":  "2010s",
+        "country":  "Japan",
+        "language":  "Japanese",
+        "duration":  "4 Seasons",
+        "description":  "After his hometown is destroyed and his mother is killed, young Eren Jaeger vows to cleanse the earth of the giant humanoid Titans that have brought humanity to the brink of extinction.",
+        "rating":  9.1,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BZjliODY5MzQtMmViZC00MTZmLWFhMWMtMjMwM2I3OGY1MTRiXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt2560140"
+    },
+    {
+        "title":  "Death Note",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Animation",
+                       "Crime",
+                       "Drama"
+                   ],
+        "director":  "TetsurÃ´ Araki",
+        "cast":  [
+                     "Mamoru Miyano",
+                     "Kappei Yamaguchi",
+                     "ShidÃ´ Nakamura"
+                 ],
+        "releaseYear":  2006,
+        "era":  "2000s",
+        "country":  "Japan",
+        "language":  "Japanese",
+        "duration":  "1 Season",
+        "description":  "An intelligent high school student goes on a secret crusade to eliminate criminals from the world after discovering a notebook capable of killing anyone whose name is written into it.",
+        "rating":  8.9,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BYTgyZDhmMTEtZDFhNi00MTc4LTg3NjUtYWJlNGE5Mzk2NzMxXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0877057"
+    },
+    {
+        "title":  "Black Mirror",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Drama",
+                       "Mystery",
+                       "Sci-Fi"
+                   ],
+        "director":  "Charlie Brooker",
+        "cast":  [
+                     "Daniel Lapaine",
+                     "Hannah John-Kamen",
+                     "Michaela Coel"
+                 ],
+        "releaseYear":  2011,
+        "era":  "2010s",
+        "country":  "UK",
+        "language":  "English",
+        "duration":  "6 Seasons",
+        "description":  "An anthology series exploring a twisted, high-tech multiverse where humanity\u0027s greatest innovations and darkest instincts collide.",
+        "rating":  8.7,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BODcxMWI2NDMtYTc3NC00OTZjLWFmNmUtM2NmY2I1ODkxYzczXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt2085059"
+    },
+    {
+        "title":  "Fargo",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Crime",
+                       "Drama",
+                       "Thriller"
+                   ],
+        "director":  "Noah Hawley",
+        "cast":  [
+                     "Billy Bob Thornton",
+                     "Martin Freeman",
+                     "Allison Tolman",
+                     "Colin Hanks"
+                 ],
+        "releaseYear":  2014,
+        "era":  "2010s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "5 Seasons",
+        "description":  "Various chronicles of deception, intrigue and murder in and around frozen Minnesota. Yet all of these tales somehow lead back in one way or another to Fargo, North Dakota.",
+        "rating":  8.9,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMjMzMTIzMTUwN15BMl5BanBnXkFtZTgwNjE0NTg0MTE@._V1_.jpg",
+        "imdbId":  "tt2802850"
+    },
+    {
+        "title":  "Ted Lasso",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Comedy",
+                       "Drama",
+                       "Sport"
+                   ],
+        "director":  "Brendan Hunt",
+        "cast":  [
+                     "Jason Sudeikis",
+                     "Brett Goldstein",
+                     "Hannah Waddingham",
+                     "Juno Temple"
+                 ],
+        "releaseYear":  2020,
+        "era":  "2020s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "3 Seasons",
+        "description":  "American college football coach Ted Lasso heads to London to manage AFC Richmond, a struggling English Premier League football team.",
+        "rating":  8.8,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BM2ZlYTU0YWUtMzY4OC00N2JkLTk1ZGQtN2UxNWJhMTBkMzM4XkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt10986410"
+    },
+    {
+        "title":  "The Bear",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Comedy",
+                       "Drama"
+                   ],
+        "director":  "Christopher Storer",
+        "cast":  [
+                     "Jeremy Allen White",
+                     "Ebon Moss-Bachrach",
+                     "Ayo Edebiri"
+                 ],
+        "releaseYear":  2022,
+        "era":  "2020s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "3 Seasons",
+        "description":  "A young fine-dining chef comes home to Chicago to run his family Italian beef sandwich shop after a tragic suicide in his family.",
+        "rating":  8.6,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMjk2NWI5OTctODcwYy00NGRmLWFmN2YtOTZiNzFiYjVlODBkXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt14452776"
+    },
+    {
+        "title":  "Dexter",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Crime",
+                       "Drama",
+                       "Mystery"
+                   ],
+        "director":  "James Manos Jr.",
+        "cast":  [
+                     "Michael C. Hall",
+                     "Jennifer Carpenter",
+                     "David Zayas"
+                 ],
+        "releaseYear":  2006,
+        "era":  "2000s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "8 Seasons",
+        "description":  "He\u0027s smart. He\u0027s lovable. He\u0027s Dexter Morgan, America\u0027s favorite serial killer, who spends his days solving crimes and nights committing them.",
+        "rating":  8.7,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BNTE5ZGI2N2UtYmFiMi00ZGIxLWI1ZTMtYWJkZDYxNDZiOTQwXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0773262"
+    },
+    {
+        "title":  "The Mandalorian",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Action",
+                       "Adventure",
+                       "Sci-Fi"
+                   ],
+        "director":  "Jon Favreau",
+        "cast":  [
+                     "Pedro Pascal",
+                     "Carl Weathers",
+                     "Giancarlo Esposito"
+                 ],
+        "releaseYear":  2019,
+        "era":  "2010s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "3 Seasons",
+        "description":  "The travels of a lone bounty hunter in the outer reaches of the galaxy, far from the authority of the New Republic.",
+        "rating":  8.6,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BNjgxZGM0OWUtZGY1MS00MWRmLTk2N2ItYjQyZTI1OThlZDliXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt8111088"
+    },
+    {
+        "title":  "Avatar",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Action",
+                       "Adventure",
+                       "Sci-Fi"
+                   ],
+        "director":  "James Cameron",
+        "cast":  [
+                     "Sam Worthington",
+                     "Zoe Saldana",
+                     "Sigourney Weaver",
+                     "Stephen Lang"
+                 ],
+        "releaseYear":  2009,
+        "era":  "2000s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "162 mins",
+        "description":  "A paraplegic Marine dispatched to the moon Pandora on a unique mission becomes torn between following his orders and protecting the world he feels is his home.",
+        "rating":  7.9,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMDEzMmQwZjctZWU2My00MWNlLWE0NjItMDJlYTRlNGJiZjcyXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0499549"
+    },
+    {
+        "title":  "Avatar: The Way of Water",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Action",
+                       "Adventure",
+                       "Sci-Fi"
+                   ],
+        "director":  "James Cameron",
+        "cast":  [
+                     "Sam Worthington",
+                     "Zoe Saldana",
+                     "Sigourney Weaver",
+                     "Kate Winslet"
+                 ],
+        "releaseYear":  2022,
+        "era":  "2020s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "192 mins",
+        "description":  "Jake Sully lives with his newfound family formed on the extrasolar moon Pandora. Once a familiar threat returns to finish what was previously started, Jake must work with Neytiri and the army of the Na\u0027vi race to protect their home.",
+        "rating":  7.6,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BNWI0Y2NkOWEtMmM2OC00MjQ3LWI1YzItZGQxYzQ3NzI4NWZmXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt1630029"
+    },
+    {
+        "title":  "Titanic",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Drama",
+                       "Romance"
+                   ],
+        "director":  "James Cameron",
+        "cast":  [
+                     "Leonardo DiCaprio",
+                     "Kate Winslet",
+                     "Billy Zane",
+                     "Kathy Bates"
+                 ],
+        "releaseYear":  1997,
+        "era":  "1990s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "195 mins",
+        "description":  "A seventeen-year-old aristocrat falls in love with a kind but poor artist aboard the luxurious, ill-fated R.M.S. Titanic.",
+        "rating":  7.9,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BYzYyN2FiZmUtYWYzMy00MzViLWJkZTMtOGY1ZjgzNWMwN2YxXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0120338"
+    },
+    {
+        "title":  "Avengers: Endgame",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Action",
+                       "Adventure",
+                       "Sci-Fi"
+                   ],
+        "director":  "Anthony Russo",
+        "cast":  [
+                     "Robert Downey Jr.",
+                     "Chris Evans",
+                     "Mark Ruffalo",
+                     "Chris Hemsworth"
+                 ],
+        "releaseYear":  2019,
+        "era":  "2010s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "181 mins",
+        "description":  "After the devastating events of Avengers: Infinity War, the universe is in ruins. With the help of remaining allies, the Avengers assemble once more in order to reverse Thanos\u0027 actions and restore balance to the universe.",
+        "rating":  8.4,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMTc5MDE2ODcwNV5BMl5BanBnXkFtZTgwMzI2NzQ2NzM@._V1_.jpg",
+        "imdbId":  "tt4154796"
+    },
+    {
+        "title":  "Avengers: Infinity War",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Action",
+                       "Adventure",
+                       "Sci-Fi"
+                   ],
+        "director":  "Anthony Russo",
+        "cast":  [
+                     "Robert Downey Jr.",
+                     "Chris Hemsworth",
+                     "Mark Ruffalo",
+                     "Chris Evans"
+                 ],
+        "releaseYear":  2018,
+        "era":  "2010s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "149 mins",
+        "description":  "The Avengers and their allies must be willing to sacrifice all in an attempt to defeat the powerful Thanos before his blitz of devastation and ruin puts an end to the universe.",
+        "rating":  8.4,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMjMxNjY2MDU1OV5BMl5BanBnXkFtZTgwNzY1MTUwNTM@._V1_.jpg",
+        "imdbId":  "tt4154756"
+    },
+    {
+        "title":  "Spider-Man: Across the Spider-Verse",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Animation",
+                       "Action",
+                       "Adventure"
+                   ],
+        "director":  "Joaquim Dos Santos",
+        "cast":  [
+                     "Shameik Moore",
+                     "Hailee Steinfeld",
+                     "Brian Tyree Henry",
+                     "Oscar Isaac"
+                 ],
+        "releaseYear":  2023,
+        "era":  "2020s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "140 mins",
+        "description":  "Miles Morales catapults across the Multiverse, where he encounters a team of Spider-People charged with protecting its very existence. When the heroes clash on how to handle a new threat, Miles must redefine what it means to be a hero.",
+        "rating":  8.6,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BNThiZjA3MjItZGY5Ni00ZmJhLWEwN2EtOTBlYTA4Y2E0M2ZmXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt9362722"
+    },
+    {
+        "title":  "The Silence of the Lambs",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Crime",
+                       "Drama",
+                       "Thriller"
+                   ],
+        "director":  "Jonathan Demme",
+        "cast":  [
+                     "Jodie Foster",
+                     "Anthony Hopkins",
+                     "Lawrence A. Bonney",
+                     "Kasi Lemmons"
+                 ],
+        "releaseYear":  1991,
+        "era":  "1990s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "118 mins",
+        "description":  "A young F.B.I. cadet must receive the help of an incarcerated and manipulative cannibal killer to help catch another serial killer, a madman who skins his victims.",
+        "rating":  8.6,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BNDdhOGJhYzctYzYwZC00YmI2LWI0MjctYjg4ODdlMDExYjBlXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0102926"
+    },
+    {
+        "title":  "Saving Private Ryan",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Drama",
+                       "War"
+                   ],
+        "director":  "Steven Spielberg",
+        "cast":  [
+                     "Tom Hanks",
+                     "Matt Damon",
+                     "Tom Sizemore",
+                     "Edward Burns"
+                 ],
+        "releaseYear":  1998,
+        "era":  "1990s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "169 mins",
+        "description":  "Following the Normandy Landings, a group of U.S. soldiers go behind enemy lines to retrieve a paratrooper whose brothers have been killed in action.",
+        "rating":  8.6,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BZGZhZGQ1ZWUtZTZjYS00MDJhLWFkYjctN2ZlYjE5NWYwZDM2XkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0120815"
+    },
+    {
+        "title":  "Jurassic Park",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Action",
+                       "Adventure",
+                       "Sci-Fi"
+                   ],
+        "director":  "Steven Spielberg",
+        "cast":  [
+                     "Sam Neill",
+                     "Laura Dern",
+                     "Jeff Goldblum",
+                     "Richard Attenborough"
+                 ],
+        "releaseYear":  1993,
+        "era":  "1990s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "127 mins",
+        "description":  "A pragmatic paleontologist touring an almost complete theme park on an island in Central America is tasked with protecting a couple of kids after a power failure causes the park\u0027s cloned dinosaurs to run loose.",
+        "rating":  8.2,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMjM2MDgxMDg0Nl5BMl5BanBnXkFtZTgwNTM2OTM5NDE@._V1_.jpg",
+        "imdbId":  "tt0107290"
+    },
+    {
+        "title":  "Back to the Future",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Adventure",
+                       "Comedy",
+                       "Sci-Fi"
+                   ],
+        "director":  "Robert Zemeckis",
+        "cast":  [
+                     "Michael J. Fox",
+                     "Christopher Lloyd",
+                     "Lea Thompson",
+                     "Crispin Glover"
+                 ],
+        "releaseYear":  1985,
+        "era":  "Classic",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "116 mins",
+        "description":  "Marty McFly, a 17-year-old high school student, is accidentally sent thirty years into the past in a time-traveling DeLorean invented by his close friend, the eccentric scientist Doc Brown.",
+        "rating":  8.5,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BZmM3ZjE0NzctNjBiOC00MDZmLTgzMTUtNGVlOWFlOTNiZDJiXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0088763"
+    },
+    {
+        "title":  "Alien",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Horror",
+                       "Sci-Fi"
+                   ],
+        "director":  "Ridley Scott",
+        "cast":  [
+                     "Sigourney Weaver",
+                     "Tom Skerritt",
+                     "John Hurt",
+                     "Veronica Cartwright"
+                 ],
+        "releaseYear":  1979,
+        "era":  "Classic",
+        "country":  "UK",
+        "language":  "English",
+        "duration":  "117 mins",
+        "description":  "The crew of a commercial spacecraft encounters a deadly lifeform after investigating an unknown transmission.",
+        "rating":  8.5,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BN2NhMDk2MmEtZDQzOC00MmY5LThhYzAtMDdjZGFjOGZjMjdjXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0078748"
+    },
+    {
+        "title":  "Aliens",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Action",
+                       "Adventure",
+                       "Sci-Fi"
+                   ],
+        "director":  "James Cameron",
+        "cast":  [
+                     "Sigourney Weaver",
+                     "Michael Biehn",
+                     "Carrie Henn",
+                     "Paul Reiser"
+                 ],
+        "releaseYear":  1986,
+        "era":  "Classic",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "137 mins",
+        "description":  "Decades after surviving the Nostromo incident, Ellen Ripley is sent out to re-establish contact with a terraforming colony, only to find herself battling alien hordes.",
+        "rating":  8.4,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BN2ZiMmQ0YWItN2IwZS00Y2NhLWE0NzQtNGNiOGFjN2U4MWNmXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0090605"
+    },
+    {
+        "title":  "Terminator 2: Judgment Day",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Action",
+                       "Sci-Fi"
+                   ],
+        "director":  "James Cameron",
+        "cast":  [
+                     "Arnold Schwarzenegger",
+                     "Linda Hamilton",
+                     "Edward Furlong",
+                     "Robert Patrick"
+                 ],
+        "releaseYear":  1991,
+        "era":  "1990s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "137 mins",
+        "description":  "A cyborg, identical to the one who failed to kill Sarah Connor, must now protect her ten-year-old son John from an even more advanced and powerful cyborg.",
+        "rating":  8.6,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BNGMyMGNkMDUtMjc2Ni00NWFlLTgyODEtZTY2MzBiZTg0OWZiXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0103064"
+    },
+    {
+        "title":  "Top Gun: Maverick",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Action",
+                       "Drama"
+                   ],
+        "director":  "Joseph Kosinski",
+        "cast":  [
+                     "Tom Cruise",
+                     "Miles Teller",
+                     "Jennifer Connelly",
+                     "Jon Hamm"
+                 ],
+        "releaseYear":  2022,
+        "era":  "2020s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "130 mins",
+        "description":  "After thirty years, Maverick is still pushing the envelope as a top naval aviator, but must confront ghosts of his past when he leads TOP GUN\u0027s elite graduates on an impossible mission.",
+        "rating":  8.3,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMDBkZDNjMWEtOTdmMi00NmExLTg5MmMtNTFlYTJlNWY5YTdmXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt1745960"
+    },
+    {
+        "title":  "Casablanca",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Drama",
+                       "Romance",
+                       "War"
+                   ],
+        "director":  "Michael Curtiz",
+        "cast":  [
+                     "Humphrey Bogart",
+                     "Ingrid Bergman",
+                     "Paul Henreid",
+                     "Claude Rains"
+                 ],
+        "releaseYear":  1942,
+        "era":  "Classic",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "102 mins",
+        "description":  "A cynical expatriate American cafe owner struggles to decide whether or not to help his former lover and her fugitive husband escape the Nazis in French Morocco.",
+        "rating":  8.5,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BNWEzN2U1YTYtYTQyMS00NTVkLWE2NGQtZWFlMmM0MDNjMmRiXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0034583"
+    },
+    {
+        "title":  "12 Angry Men",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Crime",
+                       "Drama"
+                   ],
+        "director":  "Sidney Lumet",
+        "cast":  [
+                     "Henry Fonda",
+                     "Lee J. Cobb",
+                     "Martin Balsam",
+                     "Jack Warden"
+                 ],
+        "releaseYear":  1957,
+        "era":  "Classic",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "96 mins",
+        "description":  "The jury in a New York City murder trial is frustrated by a single member whose skeptical caution forces them to more carefully consider the evidence before jumping to a guilty verdict.",
+        "rating":  9.0,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BYjE4NzdmOTYtYjc5Yi00YzBiLWEzNDEtNTgxZGQ2MWVkN2NiXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0050083"
+    },
+    {
+        "title":  "Schindler\u0027s List",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Biography",
+                       "Drama",
+                       "History"
+                   ],
+        "director":  "Steven Spielberg",
+        "cast":  [
+                     "Liam Neeson",
+                     "Ralph Fiennes",
+                     "Ben Kingsley",
+                     "Caroline Goodall"
+                 ],
+        "releaseYear":  1993,
+        "era":  "1990s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "195 mins",
+        "description":  "In German-occupied Poland during World War II, industrialist Oskar Schindler gradually becomes concerned for his Jewish workforce after witnessing their persecution by the Nazis.",
+        "rating":  9.0,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BNjM1ZDQxYWUtMzQyZS00MTE1LWJmZGYtNGUyNTdlYjM3ZmVmXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0108052"
+    },
+    {
+        "title":  "The Batman",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Action",
+                       "Crime",
+                       "Drama"
+                   ],
+        "director":  "Matt Reeves",
+        "cast":  [
+                     "Robert Pattinson",
+                     "ZoÃ« Kravitz",
+                     "Jeffrey Wright",
+                     "Colin Farrell"
+                 ],
+        "releaseYear":  2022,
+        "era":  "2020s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "176 mins",
+        "description":  "When a sadistic serial killer begins murdering key political figures in Gotham, the Batman is forced to investigate the city\u0027s hidden corruption and question his family\u0027s involvement.",
+        "rating":  7.8,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMmU5NGJlMzAtMGNmOC00YjJjLTgyMzUtNjAyYmE4Njg5YWMyXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt1877830"
+    },
+    {
+        "title":  "Joker",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Crime",
+                       "Drama",
+                       "Thriller"
+                   ],
+        "director":  "Todd Phillips",
+        "cast":  [
+                     "Joaquin Phoenix",
+                     "Robert De Niro",
+                     "Zazie Beetz",
+                     "Frances Conroy"
+                 ],
+        "releaseYear":  2019,
+        "era":  "2010s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "122 mins",
+        "description":  "During the 1980s, a failed stand-up comedian is driven insane and turns to a life of crime and chaos in Gotham City while becoming an infamous psychopathic crime figure.",
+        "rating":  8.4,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BNzY3OWQ5NDktNWQ2OC00ZjdlLThkMmItMDhhNDk3NTFiZGU4XkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt7286456"
+    },
+    {
+        "title":  "Batman Begins",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Action",
+                       "Crime",
+                       "Drama"
+                   ],
+        "director":  "Christopher Nolan",
+        "cast":  [
+                     "Christian Bale",
+                     "Michael Caine",
+                     "Liam Neeson",
+                     "Katie Holmes"
+                 ],
+        "releaseYear":  2005,
+        "era":  "2000s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "140 mins",
+        "description":  "After training with his mentor, Batman begins his fight to free crime-ridden Gotham City from corruption.",
+        "rating":  8.2,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMzA2NDQzZDEtNDU5Ni00YTlkLTg2OWEtYmQwM2Y1YTBjMjFjXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0372784"
+    },
+    {
+        "title":  "The Dark Knight Rises",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Action",
+                       "Drama",
+                       "Thriller"
+                   ],
+        "director":  "Christopher Nolan",
+        "cast":  [
+                     "Christian Bale",
+                     "Tom Hardy",
+                     "Anne Hathaway",
+                     "Gary Oldman"
+                 ],
+        "releaseYear":  2012,
+        "era":  "2010s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "165 mins",
+        "description":  "Eight years after the Joker\u0027s reign of anarchy, Batman, with the help of the enigmatic Catwoman, is forced from his exile to save Gotham City from the brutal guerrilla terrorist Bane.",
+        "rating":  8.4,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMTk4ODQzNDY3Ml5BMl5BanBnXkFtZTcwODA0NTM4Nw@@._V1_.jpg",
+        "imdbId":  "tt1345836"
+    },
+    {
+        "title":  "Mad Max: Fury Road",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Action",
+                       "Adventure",
+                       "Sci-Fi"
+                   ],
+        "director":  "George Miller",
+        "cast":  [
+                     "Tom Hardy",
+                     "Charlize Theron",
+                     "Nicholas Hoult",
+                     "Hugh Keays-Byrne"
+                 ],
+        "releaseYear":  2015,
+        "era":  "2010s",
+        "country":  "Australia",
+        "language":  "English",
+        "duration":  "120 mins",
+        "description":  "In a post-apocalyptic wasteland, a woman rebels against a tyrannical ruler in search for her homeland with the aid of a group of female prisoners, a psychotic worshiper and a drifter named Max.",
+        "rating":  8.1,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BZDRkODJhOTgtOTc1OC00NTgzLTk4NjItNDgxZDY4YjlmNDY2XkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt1392190"
+    },
+    {
+        "title":  "No Country for Old Men",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Crime",
+                       "Drama",
+                       "Thriller"
+                   ],
+        "director":  "Ethan Coen",
+        "cast":  [
+                     "Tommy Lee Jones",
+                     "Javier Bardem",
+                     "Josh Brolin",
+                     "Woody Harrelson"
+                 ],
+        "releaseYear":  2007,
+        "era":  "2000s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "122 mins",
+        "description":  "Violence and mayhem ensue after a hunter stumbles upon a drug deal gone wrong and more than two million dollars in cash near the Rio Grande.",
+        "rating":  8.2,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMjA5Njk3MjM4OV5BMl5BanBnXkFtZTcwMTc5MTE1MQ@@._V1_.jpg",
+        "imdbId":  "tt0477348"
+    },
+    {
+        "title":  "There Will Be Blood",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Drama"
+                   ],
+        "director":  "Paul Thomas Anderson",
+        "cast":  [
+                     "Daniel Day-Lewis",
+                     "Paul Dano",
+                     "CiarÃ¡n Hinds"
+                 ],
+        "releaseYear":  2007,
+        "era":  "2000s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "158 mins",
+        "description":  "A story of family, religion, hatred, oil and madness, focusing on a turn-of-the-century prospector in the early days of the business.",
+        "rating":  8.2,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMjAxODQ4MDU5NV5BMl5BanBnXkFtZTcwMDU4MjU1MQ@@._V1_.jpg",
+        "imdbId":  "tt0469494"
+    },
+    {
+        "title":  "The Truman Show",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Comedy",
+                       "Drama"
+                   ],
+        "director":  "Peter Weir",
+        "cast":  [
+                     "Jim Carrey",
+                     "Ed Harris",
+                     "Laura Linney",
+                     "Noah Emmerich"
+                 ],
+        "releaseYear":  1998,
+        "era":  "1990s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "103 mins",
+        "description":  "An insurance salesman discovers his whole life is actually a reality TV show broadcast across the globe.",
+        "rating":  8.2,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BNzA3ZjZlNzYtMTdjMy00NjMzLTk5ZGYtMTkyYzNiOGM1YmM3XkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0120382"
+    },
+    {
+        "title":  "Eternal Sunshine of the Spotless Mind",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Drama",
+                       "Romance",
+                       "Sci-Fi"
+                   ],
+        "director":  "Michel Gondry",
+        "cast":  [
+                     "Jim Carrey",
+                     "Kate Winslet",
+                     "Gerd Knebel",
+                     "Mark Ruffalo"
+                 ],
+        "releaseYear":  2004,
+        "era":  "2000s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "108 mins",
+        "description":  "When their relationship turns sour, a couple undergoes a medical procedure to have each other erased from their memories.",
+        "rating":  8.3,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMTY4NzcwODg3Nl5BMl5BanBnXkFtZTcwNTEwOTMyMw@@._V1_.jpg",
+        "imdbId":  "tt0338013"
+    },
+    {
+        "title":  "The Grand Budapest Hotel",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Adventure",
+                       "Comedy",
+                       "Crime"
+                   ],
+        "director":  "Wes Anderson",
+        "cast":  [
+                     "Ralph Fiennes",
+                     "F. Murray Abraham",
+                     "Mathieu Amalric",
+                     "Adrien Brody"
+                 ],
+        "releaseYear":  2014,
+        "era":  "2010s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "99 mins",
+        "description":  "A writer encounters the owner of an aging high-class hotel, who tells him of his early years serving as a lobby boy in the hotel\u0027s glorious years under an exceptional concierge.",
+        "rating":  8.1,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMzM5NjUxOTEyMl5BMl5BanBnXkFtZTgwNjEyMDM0MDE@._V1_.jpg",
+        "imdbId":  "tt2278388"
+    },
+    {
+        "title":  "Drishyam",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Crime",
+                       "Drama",
+                       "Mystery"
+                   ],
+        "director":  "Nishikant Kamat",
+        "cast":  [
+                     "Ajay Devgn",
+                     "Shriya Saran",
+                     "Tabu",
+                     "Rajat Kapoor"
+                 ],
+        "releaseYear":  2015,
+        "era":  "2010s",
+        "country":  "India",
+        "language":  "Hindi",
+        "duration":  "163 mins",
+        "description":  "Desperate measures are taken by a man who tries to save his family from the dark side of the law, after they commit an unexpected crime.",
+        "rating":  8.2,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BYjMzZTU0NzUtZGQ0MC00Y2M4LWI5ZDUtZjY1YmNjMjNmNmI3XkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt4430212"
+    },
+    {
+        "title":  "Swades",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Drama"
+                   ],
+        "director":  "Ashutosh Gowariker",
+        "cast":  [
+                     "Shah Rukh Khan",
+                     "Gayatri Joshi",
+                     "Kishori Ballal"
+                 ],
+        "releaseYear":  2004,
+        "era":  "2000s",
+        "country":  "India",
+        "language":  "Hindi",
+        "duration":  "210 mins",
+        "description":  "A successful project manager at NASA returns to India to take his childhood nanny with him, only to discover the grassroots reality of rural village life.",
+        "rating":  8.2,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BOTY3OTBjMGItNzAzMC00MDQ3LTliZjUtMWIyMjk1NDZjNTQ4XkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0367110"
+    },
+    {
+        "title":  "Sholay",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Action",
+                       "Adventure",
+                       "Comedy"
+                   ],
+        "director":  "Ramesh Sippy",
+        "cast":  [
+                     "Dharmendra",
+                     "Sanjeev Kumar",
+                     "Hema Malini",
+                     "Amitabh Bachchan"
+                 ],
+        "releaseYear":  1975,
+        "era":  "Classic",
+        "country":  "India",
+        "language":  "Hindi",
+        "duration":  "204 mins",
+        "description":  "After his family is murdered by a notorious and ruthless bandit of the ravines, a former police officer enlists the services of two outlaws to take down the bandit.",
+        "rating":  8.1,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BNmI1NTRmMWQtNDJlZC00MGIzLWEwYzctYTQwNTI2NWNjM2MwXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0073707"
+    },
+    {
+        "title":  "Vikram",
+        "mediaType":  "MOVIE",
+        "genres":  [
+                       "Action",
+                       "Crime",
+                       "Thriller"
+                   ],
+        "director":  "Lokesh Kanagaraj",
+        "cast":  [
+                     "Kamal Haasan",
+                     "Vijay Sethupathi",
+                     "Fahadh Faasil",
+                     "Suriya"
+                 ],
+        "releaseYear":  2022,
+        "era":  "2020s",
+        "country":  "India",
+        "language":  "Hindi",
+        "duration":  "175 mins",
+        "description":  "A high-octane action thriller following a covert agent on a trail of masked vigilantes and ruthless drug kingpins.",
+        "rating":  8.3,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMmViYjExY2UtMzZjOS00OGQ2LWEzNWYtNGYxY2NkY2RmMDE3XkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt9179430"
+    },
+    {
+        "title":  "ShÅgun",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Adventure",
+                       "Drama",
+                       "History"
+                   ],
+        "director":  "Rachel Kondo",
+        "cast":  [
+                     "Hiroyuki Sanada",
+                     "Cosmo Jarvis",
+                     "Anna Sawai",
+                     "Tadanobu Asano"
+                 ],
+        "releaseYear":  2024,
+        "era":  "2020s",
+        "country":  "Japan",
+        "language":  "Japanese",
+        "duration":  "1 Season",
+        "description":  "When a mysterious European ship is found marooned in a nearby fishing village, Lord Yoshii Toranaga discovers secrets that could tip the scales of power in feudal Japan.",
+        "rating":  8.7,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BZmJkMDRjYzEtMWI3Ny00OWE3LWJlNTItMGQ1MTQzMzc3NDY5XkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt2788316"
+    },
+    {
+        "title":  "Fallout",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Action",
+                       "Adventure",
+                       "Sci-Fi"
+                   ],
+        "director":  "Jonathan Nolan",
+        "cast":  [
+                     "Ella Purnell",
+                     "Aaron Moten",
+                     "Walton Goggins",
+                     "Kyle MacLachlan"
+                 ],
+        "releaseYear":  2024,
+        "era":  "2020s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "1 Season",
+        "description":  "In a future, post-apocalyptic Los Angeles brought about by nuclear decimation, citizens must live in underground bunkers to protect themselves from radiation, mutants and bandits.",
+        "rating":  8.4,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BYzE1MTZmY2ItMTgxNi00OGU5LTk4NTItMmY2ODFhYzhjZjRkXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt12637874"
+    },
+    {
+        "title":  "The Office (US)",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Comedy"
+                   ],
+        "director":  "Greg Daniels",
+        "cast":  [
+                     "Steve Carell",
+                     "Rainn Wilson",
+                     "John Krasinski",
+                     "Jenna Fischer"
+                 ],
+        "releaseYear":  2005,
+        "era":  "2000s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "9 Seasons",
+        "description":  "A mockumentary on a group of typical office workers, where the workday consists of ego clashes, inappropriate behavior, and tedium at Dunder Mifflin.",
+        "rating":  9.0,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BZjQwYzBlYzUtZjhhOS00ZDQ0LWE0NzAtYTk4MjgzZTNkZWEzXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0386676"
+    },
+    {
+        "title":  "Band of Brothers",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Drama",
+                       "History",
+                       "War"
+                   ],
+        "director":  "Phil Alden Robinson",
+        "cast":  [
+                     "Scott Grimes",
+                     "Damian Lewis",
+                     "Ron Livingston",
+                     "David Schwimmer"
+                 ],
+        "releaseYear":  2001,
+        "era":  "2000s",
+        "country":  "USA",
+        "language":  "English",
+        "duration":  "1 Season",
+        "description":  "The story of Easy Company of the U.S. Army 101st Airborne Division and their mission in World War II Europe, from Operation Overlord to V-J Day.",
+        "rating":  9.4,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BYjdlNGJlYjQtMDU2Mi00ZjA1LWEwYzgtYzlmNDM5MmE1ZGUwXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt0185906"
+    },
+    {
+        "title":  "Fleabag",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Comedy",
+                       "Drama"
+                   ],
+        "director":  "Harry Bradbeer",
+        "cast":  [
+                     "Phoebe Waller-Bridge",
+                     "Sian Clifford",
+                     "Olivia Colman",
+                     "Andrew Scott"
+                 ],
+        "releaseYear":  2016,
+        "era":  "2010s",
+        "country":  "UK",
+        "language":  "English",
+        "duration":  "2 Seasons",
+        "description":  "A comedy series adapted from the award-winning play about a dry-witted woman, known only as Fleabag, navigating life and love in London while trying to cope with tragedy.",
+        "rating":  8.7,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BMjA4MzU5NzQxNV5BMl5BanBnXkFtZTgwOTg3MDA5NzM@._V1_.jpg",
+        "imdbId":  "tt5687612"
+    },
+    {
+        "title":  "The Crown",
+        "mediaType":  "WEB_SERIES",
+        "genres":  [
+                       "Biography",
+                       "Drama",
+                       "History"
+                   ],
+        "director":  "Peter Morgan",
+        "cast":  [
+                     "Claire Foy",
+                     "Olivia Colman",
+                     "Imelda Staunton",
+                     "Matt Smith"
+                 ],
+        "releaseYear":  2016,
+        "era":  "2010s",
+        "country":  "UK",
+        "language":  "English",
+        "duration":  "6 Seasons",
+        "description":  "Follows the political rivalries and romance of Queen Elizabeth II\u0027s reign and the events that shaped the second half of the twentieth century.",
+        "rating":  8.6,
+        "imageUrl":  "https://m.media-amazon.com/images/M/MV5BODcyODZlZDMtZGE0Ni00NjBhLWJlYTAtZDdlNWY3MzkwMGVhXkEyXkFqcGc@._V1_.jpg",
+        "imdbId":  "tt4786824"
+    }
+]

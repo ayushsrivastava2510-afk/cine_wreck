@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CineRec - AI Movies & Web Series Recommendation System</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- FontAwesome 6 Icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.2/dist/chart.umd.min.js"></script>
+  <!-- Google Fonts: Inter -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Red & Black Gradient Cinematic CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Minimal Navbar -->
+  <nav class="app-navbar d-flex justify-content-between align-items-center sticky-top">
+    <div class="d-flex align-items-center gap-3">
+      <div class="d-flex align-items-center">
+        <span class="brand-dot"></span>
+        <span class="brand-title">CineRec AI</span>
+      </div>
+      <span class="brand-badge"><i class="fa-solid fa-film me-1"></i>Movies & Series</span>
+    </div>
+
+    <!-- View Switcher -->
+    <div class="pill-toggle-container">
+      <button id="viewUserBtn" class="pill-toggle-btn active" onclick="switchDashboard('user')">
+        Viewer Feed
+      </button>
+      <button id="viewAdminBtn" class="pill-toggle-btn" onclick="switchDashboard('admin')">
+        Admin Console
+      </button>
+    </div>
+  </nav>
+
+  <!-- Notification Toast -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3" style="z-index: 1100;">
+    <div id="liveToast" class="toast pastel-toast align-items-center" role="alert" aria-live="assertive" aria-atomic="true">
+      <div class="d-flex p-2">
+        <div class="toast-body d-flex align-items-center gap-2" id="toastMessage">
+          Updated successfully.
+        </div>
+        <button type="button" class="btn-close me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+    </div>
+  </div>
+
+  <main class="container py-4" style="max-width: 1140px;">
+
+    <!-- ========================================== -->
+    <!--            USER DASHBOARD VIEW             -->
+    <!-- ========================================== -->
+    <div id="userDashboardView">
+      
+      <!-- User Persona Bar & Watchlist Summary -->
+      <div class="minimal-card p-3 p-md-4 mb-4">
+        <div class="row align-items-center gy-3">
+          <div class="col-md-6 d-flex align-items-center gap-3">
+            <img id="userAvatar" src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150" alt="Avatar" class="persona-avatar">
+            <div>
+              <div class="d-flex align-items-center gap-2">
+                <h6 class="mb-0 fw-bold" id="userName">Welcome, Cinema Lover</h6>
+                <span class="badge" style="background: rgba(255, 255, 255, 0.1); color: #bbb; border: 1px solid rgba(255, 255, 255, 0.2); font-weight: 600;" id="userRoleBadge">GUEST</span>
+              </div>
+              <div class="small text-secondary" id="userEmail" style="font-size: 0.76rem;">Sign in to customize your private watchlist &amp; recommendations</div>
+              <div class="small mt-1 text-secondary" id="userPreferencesSummary">
+                Loading cinema taste...
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 d-flex justify-content-md-end gap-2 align-items-center flex-wrap">
+            <button class="btn btn-sm btn-danger rounded-pill px-3" id="headerSignInBtn" onclick="openSignInModal()">
+              <i class="fa-solid fa-arrow-right-to-bracket me-1"></i> Sign In
+            </button>
+            <button class="btn-pastel-primary" onclick="openWatchlistModal()">
+              <i class="fa-solid fa-bookmark me-1"></i> Watchlist (<span id="userWatchlistCount">0</span>)
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ========================================== -->
+      <!--  TOP ONBOARDING PREFERENCE DROPDOWNS BAR   -->
+      <!-- ========================================== -->
+      <div class="minimal-card p-4 mb-4" style="background: linear-gradient(135deg, #24050a 0%, #120306 45%, #0a0709 100%); border: 1px solid rgba(229, 9, 20, 0.35);">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <div>
+            <h6 class="fw-bold mb-1 text-light"><i class="fa-solid fa-sliders me-2" style="color: var(--red-primary);"></i>Select Your Movie & Series Preferences</h6>
+            <p class="text-secondary small mb-0">Choose your criteria below to instantly guide the AI recommendation engine:</p>
+          </div>
+          <button class="btn-theme-ghost" onclick="resetPreferences()">
+            <i class="fa-solid fa-arrow-rotate-left me-1"></i> Reset
+          </button>
+        </div>
+
+        <form id="onboardingPreferenceForm" onsubmit="applyOnboardingPreferences(event)">
+          <div class="row row-cols-2 row-cols-md-4 row-cols-lg-7 g-2 mb-3">
+            
+            <!-- 1. Media Type Dropdown -->
+            <div class="col">
+              <label class="form-label small fw-semibold text-secondary mb-1">Type</label>
+              <select id="prefMediaType" class="form-select form-select-sm">
+                <option value="ALL">All Formats</option>
+                <option value="MOVIE">Movies Only</option>
+                <option value="WEB_SERIES">Web Series Only</option>
+              </select>
+            </div>
+
+            <!-- 2. Genre Dropdown -->
+            <div class="col">
+              <label class="form-label small fw-semibold text-secondary mb-1">Genre</label>
+              <select id="prefGenre" class="form-select form-select-sm">
+                <option value="ALL">All Genres</option>
+                <option value="Sci-Fi">Sci-Fi</option>
+                <option value="Crime">Crime</option>
+                <option value="Drama">Drama</option>
+                <option value="Action">Action</option>
+                <option value="Thriller">Thriller</option>
+                <option value="Comedy">Comedy</option>
+                <option value="Animation">Animation</option>
+                <option value="History">History</option>
+                <option value="Fantasy">Fantasy</option>
+              </select>
+            </div>
+
+            <!-- 3. Era / Time Dropdown -->
+            <div class="col">
+              <label class="form-label small fw-semibold text-secondary mb-1">Year / Era</label>
+              <select id="prefEra" class="form-select form-select-sm">
+                <option value="ALL">All Eras</option>
+                <option value="2020s">2020s (Recent)</option>
+                <option value="2010s">2010s</option>
+                <option value="2000s">2000s</option>
+                <option value="1990s">1990s (90s Classics)</option>
+                <option value="Classic">Classics</option>
+              </select>
+            </div>
+
+            <!-- 4. Country Dropdown -->
+            <div class="col">
+              <label class="form-label small fw-semibold text-secondary mb-1">Country</label>
+              <select id="prefCountry" class="form-select form-select-sm">
+                <option value="ALL">All Countries</option>
+                <option value="USA">USA</option>
+                <option value="India">India</option>
+                <option value="South Korea">South Korea</option>
+                <option value="UK">UK</option>
+                <option value="Japan">Japan</option>
+                <option value="Germany">Germany</option>
+                <option value="Spain">Spain</option>
+              </select>
+            </div>
+
+            <!-- 5. Language Dropdown -->
+            <div class="col">
+              <label class="form-label small fw-semibold text-secondary mb-1">Language</label>
+              <select id="prefLanguage" class="form-select form-select-sm">
+                <option value="ALL">All Languages</option>
+                <option value="English">English</option>
+                <option value="Hindi">Hindi</option>
+                <option value="Korean">Korean</option>
+                <option value="Japanese">Japanese</option>
+                <option value="German">German</option>
+                <option value="Spanish">Spanish</option>
+              </select>
+            </div>
+
+            <!-- 6. Duration Dropdown -->
+            <div class="col">
+              <label class="form-label small fw-semibold text-secondary mb-1">Duration</label>
+              <select id="prefDuration" class="form-select form-select-sm">
+                <option value="ANY">Any Length</option>
+                <option value="SHORT">Short (&lt; 120m / 1 Season)</option>
+                <option value="MEDIUM">Standard (120-150m)</option>
+                <option value="LONG">Epic (&gt; 150m / Multi-season)</option>
+              </select>
+            </div>
+
+            <!-- 7. IMDb Rating Preference Dropdown -->
+            <div class="col">
+              <label class="form-label small fw-semibold text-secondary mb-1">Min IMDb Rating</label>
+              <select id="prefMinRating" class="form-select form-select-sm">
+                <option value="0">Any Rating</option>
+                <option value="7.5">7.5+ High Rating</option>
+                <option value="8.0" selected>8.0+ Acclaimed</option>
+                <option value="8.5">8.5+ Masterpiece</option>
+                <option value="9.0">9.0+ Legendary</option>
+              </select>
+            </div>
+
+          </div>
+
+          <div class="d-flex justify-content-end">
+            <button type="submit" class="btn-pastel-primary">
+              <i class="fa-solid fa-sparkles me-1"></i> Apply & Discover
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- ========================================== -->
+      <!--       AI AGENT / BOT CONCIERGE CARD        -->
+      <!-- ========================================== -->
+      <div class="minimal-card p-3 p-md-4 mb-4" id="aiAgentCard" style="border-left: 4px solid var(--red-primary); background: linear-gradient(135deg, #26050b 0%, #140407 50%, #0d0a0d 100%); border: 1px solid rgba(229, 9, 20, 0.35);">
+        <div class="d-flex align-items-start gap-3">
+          <div class="p-2 rounded-circle" style="background: linear-gradient(135deg, #e50914 0%, #8b0008 100%); color: #ffffff; font-size: 1.25rem; box-shadow: 0 0 12px rgba(229, 9, 20, 0.5);">
+            <i class="fa-solid fa-robot"></i>
+          </div>
+          <div class="flex-grow-1">
+            <div class="d-flex align-items-center justify-content-between mb-1">
+              <h6 class="fw-bold mb-0" style="color: #ff4d5a;">RecAI Cinema Agent</h6>
+              <span class="badge" style="background: rgba(229, 9, 20, 0.25); color: #ff8a95; border: 1px solid rgba(229, 9, 20, 0.4); font-size: 0.7rem;">Live Learning Engine</span>
+            </div>
+            <p class="small mb-0 text-secondary" id="aiBotMessageText" style="line-height: 1.5;">
+              Analyzing your watchlist additions, favorite directors, and actors to formulate deep cinematic recommendations...
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Minimal Navigation Tabs -->
+      <div class="d-flex gap-2 mb-4">
+        <button class="minimal-tab-btn active" id="recs-tab" onclick="switchUserTab('recs')">
+          <i class="fa-solid fa-sparkles me-1" style="color: #ff3b4b;"></i> AI Recommended Titles
+        </button>
+        <button class="minimal-tab-btn" id="catalog-tab" onclick="switchUserTab('catalog')">
+          <i class="fa-solid fa-clapperboard me-1 text-secondary"></i> Full Cinema Catalog
+        </button>
+      </div>
+
+      <!-- Tab Content Area -->
+      <div id="recsTabPane">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <div>
+            <h5 class="fw-bold mb-1" id="recsSectionTitle"><i class="fa-solid fa-sparkles me-2" style="color: var(--red-primary);"></i>Similar to Your Watchlist</h5>
+            <p class="text-secondary small mb-0" id="recsSectionSubtitle">Anchored directly by your personal watchlist, analyzing directors, actors, genres, and storylines.</p>
+          </div>
+          <button class="btn-theme-ghost" onclick="loadRecommendations()">
+            <i class="fa-solid fa-rotate-right me-1 text-secondary"></i> Refresh
+          </button>
+        </div>
+
+        <!-- Dynamic Multi-Category Sliding Columns & Watchlist DNA -->
+        <div id="recommendationsSectionContent">
+          <!-- Dynamic sliding columns filled by JS -->
+        </div>
+      </div>
+
+      <div id="catalogTabPane" style="display: none;">
+        <div class="row align-items-center mb-3 g-2">
+          <div class="col-md-5">
+            <div class="d-flex align-items-center gap-2 mb-1">
+              <h5 class="fw-bold mb-0">Cinema &amp; Series Library</h5>
+              <span class="badge" style="background: rgba(229, 9, 20, 0.25); color: #ff8a95; border: 1px solid rgba(229, 9, 20, 0.4);" id="catalogTotalBadge">Loading titles...</span>
+            </div>
+            <p class="text-secondary small mb-0">Browse offline catalog or search the global database for any title in the world!</p>
+          </div>
+          <div class="col-md-7 d-flex gap-2 justify-content-md-end flex-wrap align-items-center">
+            <select id="catalogRatingFilter" class="form-select form-select-sm w-auto" onchange="filterCatalog()">
+              <option value="0">All IMDb Ratings</option>
+              <option value="7.5">7.5+ IMDb</option>
+              <option value="8.0">8.0+ IMDb</option>
+              <option value="8.5">8.5+ IMDb</option>
+              <option value="9.0">9.0+ IMDb</option>
+            </select>
+            <select id="catalogCategoryFilter" class="form-select form-select-sm w-auto" onchange="filterCatalog()">
+              <option value="ALL">All Genres</option>
+              <option value="Sci-Fi">Sci-Fi</option>
+              <option value="Crime">Crime</option>
+              <option value="Drama">Drama</option>
+              <option value="Action">Action</option>
+              <option value="Thriller">Thriller</option>
+              <option value="Comedy">Comedy</option>
+              <option value="Animation">Animation</option>
+              <option value="History">History</option>
+              <option value="Fantasy">Fantasy</option>
+            </select>
+            <div class="input-group input-group-sm w-auto" style="min-width: 290px;">
+              <input type="text" id="catalogSearchInput" class="form-control form-control-sm" placeholder="Search title, director, actor..." onkeyup="onCatalogSearchKeyup(event)">
+              <button class="btn btn-warning btn-sm fw-bold d-flex align-items-center gap-1 text-dark" type="button" title="Fetch live data from IMDb API" onclick="searchGlobalTmdb()">
+                <i class="fa-brands fa-imdb fs-6"></i> IMDb API
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Live IMDb Search Results Section -->
+        <div id="globalSearchResultsContainer" class="p-3 mb-4 rounded-3" style="display: none; background: linear-gradient(135deg, #1f050b 0%, #100306 60%, #0a0709 100%); border: 1px solid rgba(245, 197, 24, 0.45); box-shadow: 0 0 20px rgba(245, 197, 24, 0.15);">
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <div class="d-flex align-items-center gap-2">
+              <span class="badge" style="background: #f5c518; color: #000; font-weight: 800; font-size: 0.8rem;"><i class="fa-brands fa-imdb me-1"></i> Live IMDb API Stream</span>
+              <span class="small text-secondary" id="globalSearchQuerySummary">Real-time data from official IMDb API</span>
+            </div>
+            <button class="btn btn-sm btn-theme-ghost" onclick="closeGlobalSearchResults()">
+              <i class="fa-solid fa-xmark me-1"></i> Close
+            </button>
+          </div>
+          <div id="globalSearchGrid" class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-3">
+            <!-- Dynamic Global Cards -->
+          </div>
+        </div>
+
+        <div id="catalogGrid" class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-3">
+          <!-- Dynamic cards -->
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ========================================== -->
+    <!--            ADMIN DASHBOARD VIEW            -->
+    <!-- ========================================== -->
+    <div id="adminDashboardView" style="display: none;">
+      
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+          <h4 class="fw-bold mb-1">Cinema Admin Intelligence Console</h4>
+          <p class="text-secondary small mb-0">Configure movie & series recommendation algorithms and track platform effectiveness.</p>
+        </div>
+        <button class="btn-theme-ghost" onclick="loadAdminData()">
+          <i class="fa-solid fa-arrows-rotate me-1 text-secondary"></i> Refresh
+        </button>
+      </div>
+
+      <!-- Section 1: Minimal KPI Cards -->
+      <div class="row row-cols-2 row-cols-md-3 row-cols-lg-6 g-3 mb-4">
+        <div class="col">
+          <div class="kpi-pastel-card">
+            <div class="kpi-pastel-lbl">Impressions</div>
+            <div class="kpi-pastel-val text-secondary" id="kpiServed">0</div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="kpi-pastel-card">
+            <div class="kpi-pastel-lbl">Interactions</div>
+            <div class="kpi-pastel-val" style="color: #ff4d5a;" id="kpiClicks">0</div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="kpi-pastel-card">
+            <div class="kpi-pastel-lbl">CTR</div>
+            <div class="kpi-pastel-val" style="color: #ff7582;" id="kpiCtr">0.0%</div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="kpi-pastel-card">
+            <div class="kpi-pastel-lbl">Watch Rate</div>
+            <div class="kpi-pastel-val" style="color: #fbbf24;" id="kpiConversion">0.0%</div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="kpi-pastel-card">
+            <div class="kpi-pastel-lbl">MAE</div>
+            <div class="kpi-pastel-val" style="color: #94a3b8;" id="kpiMae">0.00</div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="kpi-pastel-card">
+            <div class="kpi-pastel-lbl">Users</div>
+            <div class="kpi-pastel-val text-light" id="kpiUsers">0</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 2: Algorithm Parameters & AI Diagnostic Advice -->
+      <div class="row g-4 mb-4">
+        
+        <!-- Algorithm Tuning Form -->
+        <div class="col-lg-6">
+          <div class="minimal-card p-4 h-100">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <h6 class="fw-bold mb-0">System Algorithm Settings</h6>
+              <span class="badge" style="background: rgba(229, 9, 20, 0.25); color: #ff6b76; border: 1px solid rgba(229, 9, 20, 0.4);">Active</span>
+            </div>
+
+            <form id="adminSettingsForm" onsubmit="saveAdminSettings(event)">
+              <div class="mb-3">
+                <label class="form-label small fw-semibold text-secondary">Algorithm Mode:</label>
+                <div class="d-flex gap-3">
+                  <div class="form-check">
+                    <input class="form-check-input" type="radio" name="algorithmMode" id="modeHybrid" value="HYBRID" checked onchange="onModeChange()">
+                    <label class="form-check-label small" for="modeHybrid">Hybrid (Recommended)</label>
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input" type="radio" name="algorithmMode" id="modeContent" value="CONTENT_BASED" onchange="onModeChange()">
+                    <label class="form-check-label small" for="modeContent">Content &amp; Watchlist</label>
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input" type="radio" name="algorithmMode" id="modeCollab" value="COLLABORATIVE" onchange="onModeChange()">
+                    <label class="form-check-label small" for="modeCollab">Collaborative</label>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Weights -->
+              <div id="weightsContainer" class="p-3 mb-3 rounded-3" style="background-color: var(--surface-subtle); border: 1px solid var(--border-color);">
+                <div class="mb-3">
+                  <div class="d-flex justify-content-between">
+                    <label for="contentWeightSlider" class="form-label small fw-semibold mb-1 text-secondary">Watchlist &amp; Content Weight (W_cb):</label>
+                    <span id="contentWeightValue" class="badge" style="background: var(--red-gradient-btn); color: #ffffff;">0.55</span>
+                  </div>
+                  <input type="range" class="form-range" id="contentWeightSlider" min="0" max="1" step="0.05" value="0.55" oninput="syncWeights('content')">
+                </div>
+                <div>
+                  <div class="d-flex justify-content-between">
+                    <label for="collabWeightSlider" class="form-label small fw-semibold mb-1 text-secondary">Collaborative Filtering Weight (W_cf):</label>
+                    <span id="collabWeightValue" class="badge" style="background: rgba(229, 9, 20, 0.3); color: #ff8a95; border: 1px solid rgba(229, 9, 20, 0.4);">0.45</span>
+                  </div>
+                  <input type="range" class="form-range" id="collabWeightSlider" min="0" max="1" step="0.05" value="0.45" oninput="syncWeights('collab')">
+                </div>
+              </div>
+
+              <div class="row g-3 mb-3">
+                <div class="col-6">
+                  <label for="simThresholdInput" class="form-label small fw-semibold text-secondary">Similarity Threshold:</label>
+                  <input type="number" id="simThresholdInput" class="form-control form-control-sm" min="0.05" max="0.9" step="0.05" value="0.10" required>
+                </div>
+                <div class="col-6">
+                  <label for="topKInput" class="form-label small fw-semibold text-secondary">Top-K Recommendations:</label>
+                  <input type="number" id="topKInput" class="form-control form-control-sm" min="3" max="16" value="6" required>
+                </div>
+              </div>
+
+              <div class="mb-4">
+                <label for="minInteractionsInput" class="form-label small fw-semibold text-secondary">Min Interactions for Collaborative:</label>
+                <input type="number" id="minInteractionsInput" class="form-control form-control-sm" min="1" max="10" value="2" required>
+              </div>
+
+              <div class="d-flex justify-content-end">
+                <button type="submit" class="btn-pastel-primary">
+                  <i class="fa-solid fa-check me-1"></i> Update System Settings
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- AI Diagnostics Box -->
+        <div class="col-lg-6">
+          <div class="minimal-card p-4 h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <h6 class="fw-bold mb-0">Recommendation Effectiveness Insights</h6>
+                <span class="badge" style="background: rgba(251, 191, 36, 0.15); color: #fbbf24; border: 1px solid rgba(251, 191, 36, 0.3);">AI Diagnostics</span>
+              </div>
+              <p class="text-secondary small mb-3">Automated feedback generated from viewer interaction variance and watch rates:</p>
+              
+              <div id="aiSuggestionsContainer">
+                <!-- Populated dynamically -->
+              </div>
+            </div>
+
+            <div class="p-3 rounded-3 mt-3" style="background-color: var(--surface-subtle); border: 1px solid var(--border-color);">
+              <div class="small text-secondary">
+                <i class="fa-solid fa-info-circle me-1" style="color: #ff4d5a;"></i>
+                Settings take effect in real time for all users without server restart.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 3: Visual Analytics -->
+      <div class="row g-4 mb-4">
+        <div class="col-lg-6">
+          <div class="minimal-card p-4">
+            <h6 class="fw-bold mb-3">Genre &amp; Category CTR (%)</h6>
+            <div style="height: 240px;">
+              <canvas id="categoryCtrChart"></canvas>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="minimal-card p-4">
+            <h6 class="fw-bold mb-3">Viewer Interaction Breakdown</h6>
+            <div style="height: 240px;">
+              <canvas id="interactionsChart"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 4: User Profiles Table -->
+      <div class="minimal-card p-4">
+        <h6 class="fw-bold mb-3">User Profiles &amp; Personas</h6>
+        <div class="table-responsive">
+          <table class="table table-borderless align-middle mb-0">
+            <thead>
+              <tr class="text-secondary small" style="border-bottom: 1px solid var(--border-color);">
+                <th>USER</th>
+                <th>EMAIL</th>
+                <th>ROLE</th>
+                <th>PREFERRED TASTE</th>
+                <th>INTERACTIONS</th>
+                <th class="text-end">ACTION</th>
+              </tr>
+            </thead>
+            <tbody id="userProfilesTableBody">
+              <!-- Dynamically populated -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- ========================================== -->
+  <!--           WATCHLIST MODAL / DRAWER         -->
+  <!-- ========================================== -->
+  <div class="modal fade" id="watchlistModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content p-3">
+        <div class="d-flex justify-content-between align-items-center pb-2 mb-3" style="border-bottom: 1px solid var(--border-color);">
+          <div class="d-flex align-items-center gap-2">
+            <h6 class="fw-bold mb-0"><i class="fa-solid fa-bookmark me-1" style="color: var(--red-primary);"></i>My Watchlist</h6>
+            <span class="badge" style="background: var(--red-gradient-btn); color: #ffffff;" id="modalWatchlistCount">0 items</span>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <p class="small text-secondary mb-3">Titles you add here train the AI Recommendation Agent to find titles with matching directors, actors, and genres.</p>
+        
+        <div id="watchlistModalList" class="row row-cols-1 row-cols-md-2 g-3" style="max-height: 400px; overflow-y: auto;">
+          <!-- Dynamically populated -->
+        </div>
+
+        <div class="d-flex justify-content-end gap-2 mt-4 pt-2 border-top">
+          <button type="button" class="btn-theme-ghost" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================== -->
+  <!--           RATE PRODUCT MODAL               -->
+  <!-- ========================================== -->
+  <div class="modal fade" id="ratingModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-sm">
+      <div class="modal-content text-center p-3">
+        <div class="d-flex justify-content-between align-items-center pb-2 mb-2">
+          <h6 class="fw-bold mb-0">Rate Title</h6>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <p id="ratingProductTitle" class="small text-truncate fw-semibold mb-3">Product Name</p>
+        <div class="star-rating fs-3 mb-3 d-flex justify-content-center gap-2">
+          <i class="fa-solid fa-star" onclick="submitRating(2)"></i>
+          <i class="fa-solid fa-star" onclick="submitRating(4)"></i>
+          <i class="fa-solid fa-star" onclick="submitRating(6)"></i>
+          <i class="fa-solid fa-star" onclick="submitRating(8)"></i>
+          <i class="fa-solid fa-star" onclick="submitRating(10)"></i>
+        </div>
+        <div class="text-secondary" style="font-size: 0.75rem;">Click star to submit review rating (out of 10)</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================== -->
+  <!--               SIGN IN MODAL                  -->
+  <!-- ========================================== -->
+  <div class="modal fade" id="signInModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content p-4" style="background: linear-gradient(135deg, #1b0206 0%, #100609 50%, #080709 100%); border: 1px solid rgba(229, 9, 20, 0.4); box-shadow: 0 10px 40px rgba(229, 9, 20, 0.35);">
+        <div class="d-flex justify-content-between align-items-center pb-2 mb-3 border-bottom" style="border-color: rgba(255,255,255,0.1) !important;">
+          <div class="d-flex align-items-center gap-2">
+            <span class="brand-dot pulse"></span>
+            <h5 class="fw-bold mb-0 text-light"><i class="fa-solid fa-user-circle me-2" style="color: var(--red-primary);"></i>Sign In</h5>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        
+        <p class="small text-secondary mb-3">
+          Enter your <strong>Full Name</strong> and <strong>Email ID</strong> to personalize your profile. Your private watchlist and AI recommendations will be tailored to you.
+        </p>
+
+        <form id="signInForm" onsubmit="handleUserSignIn(event)">
+          <div class="mb-3">
+            <label class="form-label small fw-semibold text-secondary mb-1">Full Name</label>
+            <div class="input-group">
+              <span class="input-group-text bg-dark border-secondary text-secondary"><i class="fa-solid fa-id-card"></i></span>
+              <input type="text" id="signInFullName" class="form-control" placeholder="e.g. Ayush Srivastava" required autocomplete="name">
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label small fw-semibold text-secondary mb-1">Email ID</label>
+            <div class="input-group">
+              <span class="input-group-text bg-dark border-secondary text-secondary"><i class="fa-solid fa-envelope"></i></span>
+              <input type="email" id="signInEmail" class="form-control" placeholder="e.g. ayush@example.com" required autocomplete="email">
+            </div>
+            <div class="form-text text-secondary" style="font-size: 0.72rem;">Your personal watchlist and AI taste graph will be saved under this email.</div>
+          </div>
+
+          <button type="submit" class="btn btn-danger w-100 py-2 fw-bold rounded-pill mb-1" style="background: var(--red-gradient-btn); box-shadow: 0 4px 15px rgba(229, 9, 20, 0.4);">
+            <i class="fa-solid fa-arrow-right-to-bracket me-1"></i> Sign In &amp; Personalize Feed
+          </button>
+        </form>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 Bundle JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- App JS -->
+  <script src="app.js"></script>
+</body>
+</html>
