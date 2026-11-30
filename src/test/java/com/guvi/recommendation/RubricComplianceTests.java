@@ -272,7 +272,7 @@ class RubricComplianceTests {
 
         recServlet.service(req, resp);
         assertEquals(200, resp.getStatus());
-        assertEquals("CineRec-Native-Servlet-Engine", resp.getHeader("X-Powered-By"));
+        assertEquals("CineWreck-Native-Servlet-Engine", resp.getHeader("X-Powered-By"));
         assertTrue(resp.getContentAsString().contains("matchScore"));
 
         // 2. Test MediaCatalogServlet directly (Servlet JDBC Query dispatch)

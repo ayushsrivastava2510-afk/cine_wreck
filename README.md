@@ -1,4 +1,4 @@
-# 🎬 CineRec: AI-Powered Cinema & Web Series Recommendation System
+# 🎬 CineWreck: AI-Powered Cinema & Web Series Recommendation System
 
 [![Java](https://img.shields.io/badge/Java-21%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.oracle.com/java/)
 [![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.4.3-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)](https://spring.io/projects/spring-boot)
@@ -6,7 +6,7 @@
 [![Tests](https://img.shields.io/badge/Tests-19%20Passed%20(100%25)-success?style=for-the-badge&logo=junit5&logoColor=white)](src/test/java/com/guvi/recommendation/)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
-**CineRec** (`cine_wreck`) is an enterprise-grade, full-stack AI recommendation platform built in Java with Spring Boot. Designed with a Netflix / Prime Video aesthetic, CineRec combines **Content-Based Filtering**, **User-User Collaborative Filtering**, and **Deep Storyline NLP Analysis** to provide hyper-personalized recommendations for movies and web series based on user watchlists and interaction behavior.
+**CineWreck** is an enterprise-grade, full-stack AI recommendation platform built in Java with Spring Boot. Designed with a Netflix / Prime Video aesthetic, CineWreck combines **Content-Based Filtering**, **User-User Collaborative Filtering**, and **Deep Storyline NLP Analysis** to provide hyper-personalized recommendations for movies and web series based on user watchlists and interaction behavior.
 
 > 📋 **Looking for Evaluator / Reviewer Documentation?**  
 > Check our dedicated [Review Submission & Evaluator Guide](REVIEW_SUBMISSION_GUIDE.md) mapping all grading rubric criteria, architecture, and live demo flows.
@@ -61,7 +61,7 @@
 
 ```
                   ┌─────────────────────────────────────────┐
-                  │          CineRec Web Dashboard          │
+                  │         CineWreck Web Dashboard         │
                   │  (HTML5 / CSS3 / Vanilla JS / Chart.js) │
                   └────────────────────┬────────────────────┘
                                        │ HTTP / REST
@@ -101,14 +101,14 @@
 This project is tailored and optimized for **100% full marks** across both **Java Web** and **Java GUI / Servlet** rubrics:
 
 ### 🌐 Java Web Based Projects Marking Rubric
-| Rubric Category | Marks | Implementation in CineRec | Evidence & Documentation |
+| Rubric Category | Marks | Implementation in CineWreck | Evidence & Documentation |
 | :--- | :---: | :--- | :--- |
 | **Code Quality & Testing** | **10 / 10** | • Clean multi-layered Spring Boot architecture with SOLID OOP.<br/>• 19 automated unit & integration tests covering algorithms, concurrency, and REST endpoints.<br/>• Zero compilation warnings, robust `@RestControllerAdvice` error handling. | • [`RubricComplianceTests.java`](src/test/java/com/guvi/recommendation/RubricComplianceTests.java)<br/>• **19/19 Tests Passing (100%)** |
 | **Teamwork & Collaboration** | **5 / 5** | • Clear modular division of responsibilities (AI Engine, Servlets/JDBC, Frontend, QA).<br/>• Agile 5-sprint progression with rigorous code review standards.<br/>• Comprehensive git branching conventions and contribution guidelines. | • 👥 [Teamwork & Collaboration Guide](TEAMWORK.md)<br/>• 🤝 [Contributing Guidelines](CONTRIBUTING.md) |
 | **Innovation / Extra Effort** | **2 / 2** | • **4-Factor Watchlist AI Decomposition** (Director, Cast, Genre, Storyline NLP).<br/>• **Netflix/Prime-Style Sliding Carousels** with CSS scroll-snap.<br/>• **Real-Time Watchlist Taste DNA Bar**.<br/>• **Live TMDB & IMDb API dynamic synchronization** with poster fallbacks. | • [`ContentBasedRecommender.java`](src/main/java/com/guvi/recommendation/service/ContentBasedRecommender.java)<br/>• [`app.js`](src/main/resources/static/app.js) |
 
 ### 🖥️ Java GUI & Servlet Projects Marking Rubric
-| Rubric Category | Marks | Implementation in CineRec | Evidence & Documentation |
+| Rubric Category | Marks | Implementation in CineWreck | Evidence & Documentation |
 | :--- | :---: | :--- | :--- |
 | **Servlet Implementation** | **10 / 10** | • Standalone Jakarta Servlets (`RecommendationServlet`, `MediaCatalogServlet`) registered with `@ServletComponentScan`.<br/>• Custom `RequestAuditFilter` tracking request latency and HTTP headers.<br/>• Direct JDBC transaction management with manual commit/rollback. | • [`RecommendationServlet.java`](src/main/java/com/guvi/recommendation/servlet/RecommendationServlet.java)<br/>• [`RequestAuditFilter.java`](src/main/java/com/guvi/recommendation/servlet/RequestAuditFilter.java) |
 | **Code Quality & Execution** | **5 / 5** | • Seamless 1-step launch via `mvnw.cmd spring-boot:run` or double-clicking `run.bat`.<br/>• Embedded H2 database with zero external setup requirements.<br/>• Sub-15ms in-memory vector scoring latency. | • [`run.bat`](run.bat)<br/>• [`JdbcConnectionManager.java`](src/main/java/com/guvi/recommendation/jdbc/JdbcConnectionManager.java) |
@@ -118,8 +118,8 @@ This project is tailored and optimized for **100% full marks** across both **Jav
 
 ## 📦 Review & Submission Deliverables
 
-- 📄 **Submission Presentation (PowerPoint)**: [CineRec_Presentation.pptx](CineRec_Presentation.pptx) *(Ready to upload to form)*
-- 📄 **Submission Presentation (PDF)**: [CineRec_Presentation.pdf](CineRec_Presentation.pdf) *(Ready to upload to form)*
+- 📄 **Submission Presentation (PowerPoint)**: [CineWreck_Presentation.pptx](CineWreck_Presentation.pptx) *(Ready to upload to form)*
+- 📄 **Submission Presentation (PDF)**: [CineWreck_Presentation.pdf](CineWreck_Presentation.pdf) *(Ready to upload to form)*
 - 📋 **Evaluator / Reviewer Guide**: [REVIEW_SUBMISSION_GUIDE.md](REVIEW_SUBMISSION_GUIDE.md) *(5-minute demo walkthrough)*
 - 👥 **Teamwork & Collaboration Report**: [TEAMWORK.md](TEAMWORK.md)
 - 🤝 **Contributing Guidelines**: [CONTRIBUTING.md](CONTRIBUTING.md)

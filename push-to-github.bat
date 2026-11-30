@@ -1,7 +1,7 @@
 @echo off
 cd /d "%~dp0"
 echo ========================================================
-echo Pushing CineRec to GitHub...
+echo Pushing CineWreck to GitHub...
 echo Repository: https://github.com/ayushsrivastava2510-afk/cine_wreck.git
 echo ========================================================
 echo.

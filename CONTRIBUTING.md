@@ -1,6 +1,6 @@
-# 🤝 Contributing to CineRec
+# 🤝 Contributing to CineWreck
 
-Thank you for contributing to **CineRec**! This document provides guidelines for contributing to the codebase, git workflow, and review process.
+Thank you for contributing to **CineWreck**! This document provides guidelines for contributing to the codebase, git workflow, and review process.
 
 ---
 

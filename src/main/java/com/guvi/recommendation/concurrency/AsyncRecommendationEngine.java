@@ -38,7 +38,7 @@ public class AsyncRecommendationEngine {
             private int counter = 1;
             @Override
             public Thread newThread(Runnable r) {
-                Thread t = new Thread(r, "CineRec-Worker-" + (counter++));
+                Thread t = new Thread(r, "CineWreck-Worker-" + (counter++));
                 t.setDaemon(true);
                 return t;
             }

@@ -1,4 +1,4 @@
-# 👥 CineRec: Teamwork, Collaboration & Engineering Governance
+# 👥 CineWreck: Teamwork, Collaboration & Engineering Governance
 ### *GUVI Capstone Project #69 · Team Collaboration Report*
 
 ---
@@ -54,7 +54,7 @@ The project was executed across five iterative sprints:
 
 ### Sprint 5: Quality Assurance, Automated Tests & Presentation
 - Achieved **19 / 19 JUnit tests passing (100% BUILD SUCCESS)**.
-- Generated 16:9 widescreen presentation deck (`CineRec_Presentation.pptx` and `CineRec_Presentation.pdf`).
+- Generated 16:9 widescreen presentation deck (`CineWreck_Presentation.pptx` and `CineWreck_Presentation.pdf`).
 - Synchronized code with GitHub repository (`https://github.com/ayushsrivastava2510-afk/cine_wreck`).
 
 ---

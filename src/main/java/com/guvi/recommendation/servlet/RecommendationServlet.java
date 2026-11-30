@@ -64,7 +64,7 @@ public class RecommendationServlet extends HttpServlet {
 
         resp.setStatus(HttpServletResponse.SC_OK);
         resp.setContentType("application/json;charset=UTF-8");
-        resp.setHeader("X-Powered-By", "CineRec-Native-Servlet-Engine");
+        resp.setHeader("X-Powered-By", "CineWreck-Native-Servlet-Engine");
 
         try (PrintWriter writer = resp.getWriter()) {
             objectMapper.writeValue(writer, recommendations);

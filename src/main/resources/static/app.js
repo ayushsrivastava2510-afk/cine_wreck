@@ -11,8 +11,8 @@ let signInModalInstance = null;
 
 // Initialize on page load
 document.addEventListener('DOMContentLoaded', () => {
-  const savedId = localStorage.getItem('cinerec_active_user_id');
-  const isSignedIn = localStorage.getItem('cinerec_is_signed_in') === 'true';
+  const savedId = localStorage.getItem('cinewreck_active_user_id') || localStorage.getItem('cinerec_active_user_id');
+  const isSignedIn = (localStorage.getItem('cinewreck_is_signed_in') || localStorage.getItem('cinerec_is_signed_in')) === 'true';
   if (savedId && isSignedIn) {
     currentUserId = parseInt(savedId);
   } else {
@@ -31,10 +31,10 @@ async function initApp() {
   loadCatalog();
 
   // If user has not signed in yet, pop up the sign-in modal gently
-  const hasVisited = localStorage.getItem('cinerec_has_visited');
-  const isSignedIn = localStorage.getItem('cinerec_is_signed_in') === 'true';
+  const hasVisited = localStorage.getItem('cinewreck_has_visited') || localStorage.getItem('cinerec_has_visited');
+  const isSignedIn = (localStorage.getItem('cinewreck_is_signed_in') || localStorage.getItem('cinerec_is_signed_in')) === 'true';
   if (!hasVisited && !isSignedIn) {
-    localStorage.setItem('cinerec_has_visited', 'true');
+    localStorage.setItem('cinewreck_has_visited', 'true');
     setTimeout(() => {
       openSignInModal();
     }, 600);
@@ -107,10 +107,10 @@ async function loadUsers() {
 }
 
 function updateCurrentUserInfo() {
-  const isSignedIn = localStorage.getItem('cinerec_is_signed_in') === 'true';
-  const savedName = localStorage.getItem('cinerec_user_name');
-  const savedEmail = localStorage.getItem('cinerec_user_email');
-  const savedRole = localStorage.getItem('cinerec_user_role') || 'ADMIN';
+  const isSignedIn = (localStorage.getItem('cinewreck_is_signed_in') || localStorage.getItem('cinerec_is_signed_in')) === 'true';
+  const savedName = localStorage.getItem('cinewreck_user_name') || localStorage.getItem('cinerec_user_name');
+  const savedEmail = localStorage.getItem('cinewreck_user_email') || localStorage.getItem('cinerec_user_email');
+  const savedRole = localStorage.getItem('cinewreck_user_role') || localStorage.getItem('cinerec_user_role') || 'ADMIN';
 
   const nameEl = document.getElementById('userName');
   const emailEl = document.getElementById('userEmail');
@@ -167,8 +167,8 @@ function openSignInModal() {
     if (!signInModalInstance) {
       signInModalInstance = new bootstrap.Modal(modalEl);
     }
-    const savedName = localStorage.getItem('cinerec_user_name');
-    const savedEmail = localStorage.getItem('cinerec_user_email');
+    const savedName = localStorage.getItem('cinewreck_user_name') || localStorage.getItem('cinerec_user_name');
+    const savedEmail = localStorage.getItem('cinewreck_user_email') || localStorage.getItem('cinerec_user_email');
     if (savedName && document.getElementById('signInFullName')) {
       document.getElementById('signInFullName').value = savedName;
     }
@@ -202,12 +202,12 @@ async function handleUserSignIn(e) {
       currentUser = data.user;
 
       // Save user details to localStorage so they persist across sessions and reloads
-      localStorage.setItem('cinerec_active_user_id', currentUserId);
-      localStorage.setItem('cinerec_is_signed_in', 'true');
-      localStorage.setItem('cinerec_user_name', data.user.name);
-      localStorage.setItem('cinerec_user_email', data.user.email);
-      localStorage.setItem('cinerec_user_role', data.user.role || 'ADMIN');
-      localStorage.setItem('cinerec_has_visited', 'true');
+      localStorage.setItem('cinewreck_active_user_id', currentUserId);
+      localStorage.setItem('cinewreck_is_signed_in', 'true');
+      localStorage.setItem('cinewreck_user_name', data.user.name);
+      localStorage.setItem('cinewreck_user_email', data.user.email);
+      localStorage.setItem('cinewreck_user_role', data.user.role || 'ADMIN');
+      localStorage.setItem('cinewreck_has_visited', 'true');
 
       // Instantly update the user area with the entered details
       updateCurrentUserInfo();
@@ -496,7 +496,7 @@ async function loadRecommendations() {
           </div>
           <h5 class="fw-bold text-light mb-2">Your Personal Watchlist is Ready to Be Trained</h5>
           <p class="text-secondary small mb-3" style="max-width: 600px; margin: 0 auto; line-height: 1.5;">
-            CineRec AI uses a multi-factor recommendation engine that deeply inspects <strong>Directors</strong>, <strong>Star Cast</strong>, <strong>Genres</strong>, and <strong>Storyline Themes</strong> from everything you save. Click <strong>+ Watchlist</strong> on any title below to unlock your custom sliding carousels!
+            CineWreck AI uses a multi-factor recommendation engine that deeply inspects <strong>Directors</strong>, <strong>Star Cast</strong>, <strong>Genres</strong>, and <strong>Storyline Themes</strong> from everything you save. Click <strong>+ Watchlist</strong> on any title below to unlock your custom sliding carousels!
           </p>
           <div class="d-flex justify-content-center gap-2">
             <button class="btn btn-sm btn-danger px-4 py-2 rounded-pill fw-semibold" onclick="switchUserTab('catalog')">

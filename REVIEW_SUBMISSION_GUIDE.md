@@ -1,13 +1,13 @@
-# 🎓 CineRec: Project Review & Submission Guide
+# 🎓 CineWreck: Project Review & Submission Guide
 ### *GUVI Final Assessment / Reviewer Evaluation Guide*
 
-This document provides a concise, step-by-step evaluator dossier to facilitate grading and live demonstration of **CineRec (Project #69: AI-based Recommendation System)**.
+This document provides a concise, step-by-step evaluator dossier to facilitate grading and live demonstration of **CineWreck (Project #69: AI-based Recommendation System)**.
 
 ---
 
 ## 📌 1. Project Identification & Repository
 
-- **Project Title**: CineRec — AI-Powered Cinema & Web Series Recommendation System
+- **Project Title**: CineWreck — AI-Powered Cinema & Web Series Recommendation System
 - **Original Specification**: GUVI Capstone Project #69 (AI-based Recommendation System)
 - **Student / Developer**: Ayush
 - **Primary Tech Stack**: Java 21 LTS, Spring Boot 3.4.3, Spring Data JPA, Embedded H2 DB, Vanilla JS, Bootstrap 5
