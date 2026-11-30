@@ -3,19 +3,39 @@
 [![Java](https://img.shields.io/badge/Java-21%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.oracle.com/java/)
 [![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.4.3-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)](https://spring.io/projects/spring-boot)
 [![Database](https://img.shields.io/badge/Database-H2_Embedded-blue?style=for-the-badge&logo=sqlite&logoColor=white)](https://www.h2database.com/)
+[![Tests](https://img.shields.io/badge/Tests-19%20Passed%20(100%25)-success?style=for-the-badge&logo=junit5&logoColor=white)](src/test/java/com/guvi/recommendation/)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
-**CineRec** is an enterprise-grade, full-stack AI recommendation platform built in Java with Spring Boot. Designed with a Netflix / Prime Video aesthetic, CineRec combines **Content-Based Filtering**, **User-User Collaborative Filtering**, and **Deep Storyline NLP Analysis** to provide hyper-personalized recommendations for movies and web series based on user watchlists and interaction behavior.
+**CineRec** (`cine_wreck`) is an enterprise-grade, full-stack AI recommendation platform built in Java with Spring Boot. Designed with a Netflix / Prime Video aesthetic, CineRec combines **Content-Based Filtering**, **User-User Collaborative Filtering**, and **Deep Storyline NLP Analysis** to provide hyper-personalized recommendations for movies and web series based on user watchlists and interaction behavior.
+
+> 📋 **Looking for Evaluator / Reviewer Documentation?**  
+> Check our dedicated [Review Submission & Evaluator Guide](REVIEW_SUBMISSION_GUIDE.md) mapping all grading rubric criteria, architecture, and live demo flows.
+
+---
+
+## 📸 Visual Showcase & Presentation Slides
+
+| Title & Vision Cover | 4-Factor Watchlist AI Engine |
+| :---: | :---: |
+| ![Slide 1: Cover](presentation_slides/slide1_title_cover.jpg) | ![Slide 3: Engine](presentation_slides/slide3_ai_engine.jpg) |
+
+| Hybrid Recommendation Pipeline | Netflix-Style Sliding Columns UX |
+| :---: | :---: |
+| ![Slide 4: Architecture](presentation_slides/slide4_system_architecture.jpg) | ![Slide 5: UX](presentation_slides/slide5_user_experience.jpg) |
+
+| Mobile UI Responsive Screenshot | Production Results & Future Horizons |
+| :---: | :---: |
+| ![Mobile UI](presentation_slides/cinerec_real_mobile_screenshot.jpg) | ![Slide 6: Roadmap](presentation_slides/slide6_production_roadmap.jpg) |
 
 ---
 
 ## 🌟 Key Highlights
 
 - **🎯 Multi-Factor Watchlist AI Engine**:
-  - **Director / Auteur Matching**: Identifies auteur styles (e.g., Christopher Nolan, Vince Gilligan, Quentin Tarantino) across saved titles.
-  - **Star Cast Synergy**: Analyzes lead actors across movies and series (e.g., Leonardo DiCaprio, Cillian Murphy, Bryan Cranston).
-  - **Genre & Stylistic Weighting**: Aggregates frequency-weighted genre preferences.
-  - **Storyline & Narrative Echoes**: Tokenizes and analyzes plot descriptions using stopword-filtered keyword matching (*dream*, *heist*, *space*, *cartel*, *survival*).
+  - **Director / Auteur Matching (Weight: 4.5x)**: Identifies auteur styles (e.g., Christopher Nolan, Vince Gilligan, Quentin Tarantino) across saved titles.
+  - **Star Cast Synergy (Weight: 3.5x)**: Analyzes lead actors across movies and series (e.g., Leonardo DiCaprio, Cillian Murphy, Bryan Cranston).
+  - **Genre & Stylistic Weighting (Weight: 3.0x)**: Aggregates frequency-weighted genre preferences.
+  - **Storyline & Narrative Echoes (Weight: 2.5x)**: Tokenizes and analyzes plot descriptions using stopword-filtered keyword matching (*dream*, *heist*, *space*, *cartel*, *survival*).
 - **🎞️ Netflix-Style Horizontal Sliding Carousels**:
   - Replaces static grids with smooth `<` and `>` sliding carousels powered by CSS scroll-snap.
   - 4 Categorized Carousels:
@@ -76,6 +96,21 @@
 
 ---
 
+## 📋 Grading Rubric Compliance Matrix
+
+| Rubric Component | Implementation File(s) | Verified By Automated Tests |
+| :--- | :--- | :--- |
+| **OOP & Architecture** | `MediaItem`, `Movie`, `WebSeries`, `RecommenderStrategy` | `RubricComplianceTests#testPolymorphicMediaHierarchy` |
+| **Collections & Generics** | `TopKSelectionHeap<T>`, `GenericDatabaseOperations<T>` | `RubricComplianceTests#testBoundedGenericsAndTopKHeap` |
+| **Multithreading** | `AsyncRecommendationEngine`, `CompletableFuture`, `ReentrantLock` | `RubricComplianceTests#testAsyncRecommendationEngine` |
+| **JDBC Operations** | `JdbcConnectionManager`, `JdbcMediaDao`, `JdbcUserDao` | `RubricComplianceTests#testJdbcTransactionAndCommitRollback` |
+| **Servlets & Filters** | `RecommendationServlet`, `MediaCatalogServlet`, `RequestAuditFilter` | `RubricComplianceTests#testServletFilterAuditLogging` |
+| **Content-Based AI** | `ContentBasedRecommender.java` (Director, Cast, Genre, NLP) | `ContentBasedRecommenderTest` (3 tests) |
+| **Collaborative Filtering** | `CollaborativeFilteringRecommender.java` (Pearson matrix) | `CollaborativeFilteringRecommenderTest` (1 test) |
+| **REST APIs & Security** | `UserApiController`, `AdminApiController`, `WatchlistApiController` | `AdminAndUserApiTest` (7 tests) |
+
+---
+
 ## 🚀 Getting Started
 
 ### Prerequisites
@@ -88,8 +123,8 @@
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<your-username>/recommendation-system.git
-cd recommendation-system
+git clone https://github.com/ayushsrivastava2510-afk/cine_wreck.git
+cd cine_wreck
 
 # 2. Run the application
 # On Windows:
@@ -112,7 +147,7 @@ Once launched, open your browser and navigate to:
 
 ## 🧪 Testing
 
-Execute the comprehensive automated test suite (19 tests covering content-based similarity, collaborative neighborhood generation, cold-start handling, and REST controllers):
+Execute the comprehensive automated test suite (**19 tests** covering content-based similarity, collaborative neighborhood generation, cold-start handling, JDBC transactions, servlets, and REST controllers):
 
 ```bash
 mvnw.cmd test
