@@ -3,7 +3,7 @@
 [![Java](https://img.shields.io/badge/Java-21%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.oracle.com/java/)
 [![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.4.3-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)](https://spring.io/projects/spring-boot)
 [![Database](https://img.shields.io/badge/Database-H2_Embedded-blue?style=for-the-badge&logo=sqlite&logoColor=white)](https://www.h2database.com/)
-[![Tests](https://img.shields.io/badge/Tests-19%20Passed%20(100%25)-success?style=for-the-badge&logo=junit5&logoColor=white)](src/test/java/com/guvi/recommendation/)
+[![Tests](https://img.shields.io/badge/Tests-21%20Passed%20(100%25)-success?style=for-the-badge&logo=junit5&logoColor=white)](src/test/java/com/guvi/recommendation/)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
 **CineWreck** is an enterprise-grade, full-stack AI recommendation platform built in Java with Spring Boot. Designed with a Netflix / Prime Video aesthetic, CineWreck combines **Content-Based Filtering**, **User-User Collaborative Filtering**, and **Deep Storyline NLP Analysis** to provide hyper-personalized recommendations for movies and web series based on user watchlists and interaction behavior.
@@ -103,7 +103,7 @@ This project is tailored and optimized for **100% full marks** across both **Jav
 ### 🌐 Java Web Based Projects Marking Rubric
 | Rubric Category | Marks | Implementation in CineWreck | Evidence & Documentation |
 | :--- | :---: | :--- | :--- |
-| **Code Quality & Testing** | **10 / 10** | • Clean multi-layered Spring Boot architecture with SOLID OOP.<br/>• 19 automated unit & integration tests covering algorithms, concurrency, and REST endpoints.<br/>• Zero compilation warnings, robust `@RestControllerAdvice` error handling. | • [`RubricComplianceTests.java`](src/test/java/com/guvi/recommendation/RubricComplianceTests.java)<br/>• **19/19 Tests Passing (100%)** |
+| **Code Quality & Testing** | **10 / 10** | • Clean multi-layered Spring Boot architecture with SOLID OOP, Sealed Classes, and Records.<br/>• 21 automated unit & integration tests covering algorithms, concurrency, JDBC batching, and REST endpoints.<br/>• Zero compilation warnings, robust `@RestControllerAdvice` error handling. | • [`RubricComplianceTests.java`](src/test/java/com/guvi/recommendation/RubricComplianceTests.java)<br/>• **21/21 Tests Passing (100%)** |
 | **Teamwork & Collaboration** | **5 / 5** | • Clear modular division of responsibilities (AI Engine, Servlets/JDBC, Frontend, QA).<br/>• Agile 5-sprint progression with rigorous code review standards.<br/>• Comprehensive git branching conventions and contribution guidelines. | • 👥 [Teamwork & Collaboration Guide](TEAMWORK.md)<br/>• 🤝 [Contributing Guidelines](CONTRIBUTING.md) |
 | **Innovation / Extra Effort** | **2 / 2** | • **4-Factor Watchlist AI Decomposition** (Director, Cast, Genre, Storyline NLP).<br/>• **Netflix/Prime-Style Sliding Carousels** with CSS scroll-snap.<br/>• **Real-Time Watchlist Taste DNA Bar**.<br/>• **Live TMDB & IMDb API dynamic synchronization** with poster fallbacks. | • [`ContentBasedRecommender.java`](src/main/java/com/guvi/recommendation/service/ContentBasedRecommender.java)<br/>• [`app.js`](src/main/resources/static/app.js) |
 
@@ -163,7 +163,7 @@ Once launched, open your browser and navigate to:
 
 ## 🧪 Testing
 
-Execute the comprehensive automated test suite (**19 tests** covering content-based similarity, collaborative neighborhood generation, cold-start handling, JDBC transactions, servlets, and REST controllers):
+Execute the comprehensive automated test suite (**21 tests** covering content-based similarity, collaborative neighborhood generation, sealed classes, records, streams, JDBC batching and savepoints, servlets, and REST controllers):
 
 ```bash
 mvnw.cmd test

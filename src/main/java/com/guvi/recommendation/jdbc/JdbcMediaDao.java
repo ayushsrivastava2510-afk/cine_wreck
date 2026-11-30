@@ -3,12 +3,12 @@ package com.guvi.recommendation.jdbc;
 import com.guvi.recommendation.exception.DatabaseOperationException;
 import com.guvi.recommendation.model.MediaType;
 import com.guvi.recommendation.model.Product;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.stereotype.Repository;
 
 import java.sql.*;
-import java.util.ArrayList;
-import java.util.List;
-import java.util.Optional;
+import java.util.*;
 
 /**
  * Classes for Database Operations & JDBC Connectivity Core:
@@ -16,11 +16,15 @@ import java.util.Optional;
  * 1. Connection management via JdbcConnectionManager.
  * 2. Parameterized PreparedStatement to prevent SQL injection.
  * 3. Processing cursor rows using java.sql.ResultSet.
- * 4. Proper SQLException handling and resource cleanup (try-with-resources).
+ * 4. Advanced Batch execution via PreparedStatement.addBatch() & executeBatch().
+ * 5. Transaction Savepoints for partial rollback handling.
+ * 6. ResultSetMetaData extraction for runtime schema discovery.
+ * 7. Proper SQLException handling and resource cleanup (try-with-resources).
  */
 @Repository
 public class JdbcMediaDao implements GenericDatabaseOperations<Product, Long> {
 
+    private static final Logger log = LoggerFactory.getLogger(JdbcMediaDao.class);
     private final JdbcConnectionManager connectionManager;
 
     public JdbcMediaDao(JdbcConnectionManager connectionManager) {
@@ -50,11 +54,13 @@ public class JdbcMediaDao implements GenericDatabaseOperations<Product, Long> {
         String sql = "SELECT id, title, media_type, category, director, release_year, era, country, language, duration, description, rating, image_url, imdb_id, imdb_url FROM media_items ORDER BY id ASC";
         List<Product> list = new ArrayList<>();
         try (Connection conn = connectionManager.getConnection();
-             Statement stmt = conn.createStatement();
-             ResultSet rs = stmt.executeQuery(sql)) {
+             Statement stmt = conn.createStatement()) {
 
-            while (rs.next()) {
-                list.add(mapRowToProduct(rs));
+            stmt.setFetchSize(50); // Cursor fetch optimization
+            try (ResultSet rs = stmt.executeQuery(sql)) {
+                while (rs.next()) {
+                    list.add(mapRowToProduct(rs));
+                }
             }
             return list;
         } catch (SQLException e) {
@@ -72,6 +78,7 @@ public class JdbcMediaDao implements GenericDatabaseOperations<Product, Long> {
              PreparedStatement ps = conn.prepareStatement(sql)) {
 
             ps.setDouble(1, minRating);
+            ps.setFetchSize(25);
             try (ResultSet rs = ps.executeQuery()) {
                 while (rs.next()) {
                     list.add(mapRowToProduct(rs));
@@ -85,6 +92,8 @@ public class JdbcMediaDao implements GenericDatabaseOperations<Product, Long> {
 
     @Override
     public Product save(Product product) {
+        GenericDatabaseOperations.validateEntity(product);
+
         if (product.getId() == null) {
             // INSERT
             String sql = "INSERT INTO media_items (title, media_type, category, director, release_year, era, country, language, duration, description, rating, image_url, imdb_id, imdb_url, click_count, watchlist_count, purchase_count, rating_count, price) " +
@@ -121,6 +130,155 @@ public class JdbcMediaDao implements GenericDatabaseOperations<Product, Long> {
         }
     }
 
+    /**
+     * JDBC Batch Processing:
+     * Executes bulk insertion using PreparedStatement.addBatch() and executeBatch()
+     * wrapped in a transaction demarcation.
+     */
+    @Override
+    public int[] saveBatch(List<? extends Product> entities) {
+        if (entities == null || entities.isEmpty()) {
+            return new int[0];
+        }
+
+        String sql = "INSERT INTO media_items (title, media_type, category, director, release_year, era, country, language, duration, description, rating, image_url, imdb_id, imdb_url, click_count, watchlist_count, purchase_count, rating_count, price) " +
+                "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 0, 0, 0, 50, 0.0)";
+
+        Connection conn = null;
+        try {
+            conn = connectionManager.getConnection();
+            conn.setAutoCommit(false); // Begin batch transaction
+
+            try (PreparedStatement ps = conn.prepareStatement(sql)) {
+                for (Product product : entities) {
+                    populatePreparedStatement(ps, product);
+                    ps.addBatch();
+                }
+
+                int[] batchResults = ps.executeBatch();
+                conn.commit(); // Commit batch atomically
+                log.info("JDBC Batch insert completed for {} items.", batchResults.length);
+                return batchResults;
+            }
+        } catch (SQLException e) {
+            if (conn != null) {
+                try {
+                    conn.rollback();
+                    log.warn("JDBC Batch transaction rolled back due to error: {}", e.getMessage());
+                } catch (SQLException rbEx) {
+                    log.error("Failed to rollback batch transaction", rbEx);
+                }
+            }
+            throw new DatabaseOperationException("Error executing JDBC batch insert on media_items", e);
+        } finally {
+            if (conn != null) {
+                try {
+                    conn.setAutoCommit(true);
+                    conn.close();
+                } catch (SQLException closeEx) {
+                    log.warn("Error closing connection after batch operation", closeEx);
+                }
+            }
+        }
+    }
+
+    @Override
+    public List<Product> saveAll(Iterable<? extends Product> entities) {
+        List<Product> savedList = new ArrayList<>();
+        for (Product product : entities) {
+            savedList.add(save(product));
+        }
+        return savedList;
+    }
+
+    /**
+     * Inspects media_items column metadata using ResultSetMetaData.
+     */
+    public Map<String, String> inspectMediaTableColumns() {
+        String sql = "SELECT * FROM media_items WHERE 1=0";
+        Map<String, String> columnInfo = new LinkedHashMap<>();
+        try (Connection conn = connectionManager.getConnection();
+             Statement stmt = conn.createStatement();
+             ResultSet rs = stmt.executeQuery(sql)) {
+
+            ResultSetMetaData rsmd = rs.getMetaData();
+            int columnCount = rsmd.getColumnCount();
+            for (int i = 1; i <= columnCount; i++) {
+                String colName = rsmd.getColumnName(i);
+                String typeName = rsmd.getColumnTypeName(i);
+                int size = rsmd.getColumnDisplaySize(i);
+                columnInfo.put(colName, typeName + " (" + size + ")");
+            }
+            return columnInfo;
+        } catch (SQLException e) {
+            throw new DatabaseOperationException("Error inspecting ResultSetMetaData on media_items", e);
+        }
+    }
+
+    /**
+     * Advanced JDBC Transaction: Demonstrates Savepoints with partial rollback.
+     * Inserts validProduct, establishes a Savepoint, attempts inserting faultyProduct (simulating failure),
+     * catches failure, rolls back to Savepoint preserving validProduct, and commits.
+     */
+    public boolean demonstrateTransactionSavepoint(Product validProduct, Product faultyProduct) {
+        Connection conn = null;
+        Savepoint savepoint = null;
+        String insertSql = "INSERT INTO media_items (title, media_type, category, director, release_year, era, country, language, duration, description, rating, image_url, imdb_id, imdb_url, click_count, watchlist_count, purchase_count, rating_count, price) " +
+                "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 0, 0, 0, 50, 0.0)";
+
+        try {
+            conn = connectionManager.getConnection();
+            conn.setAutoCommit(false); // Demarcate transaction
+
+            // Step 1: Insert valid product
+            try (PreparedStatement ps1 = conn.prepareStatement(insertSql)) {
+                populatePreparedStatement(ps1, validProduct);
+                ps1.executeUpdate();
+            }
+
+            // Step 2: Establish Savepoint
+            savepoint = conn.setSavepoint("Savepoint_After_Valid_Insert");
+            log.info("Savepoint created: {}", savepoint.getSavepointName());
+
+            // Step 3: Attempt secondary insertion (simulating failure if title is null or title is "FAULTY_TRIGGER")
+            try (PreparedStatement ps2 = conn.prepareStatement(insertSql)) {
+                if (faultyProduct == null || "FAULTY_TRIGGER".equals(faultyProduct.getTitle())) {
+                    throw new SQLException("Simulated constraint violation: faulty item rejected");
+                }
+                populatePreparedStatement(ps2, faultyProduct);
+                ps2.executeUpdate();
+            } catch (SQLException simulatedError) {
+                log.warn("Secondary insertion failed as planned: {}. Rolling back to Savepoint.", simulatedError.getMessage());
+                // Partial rollback to Savepoint! (validProduct is preserved!)
+                conn.rollback(savepoint);
+            }
+
+            // Step 4: Commit transaction containing the valid item
+            conn.commit();
+            log.info("Transaction committed successfully with valid item retained.");
+            return true;
+
+        } catch (SQLException e) {
+            if (conn != null) {
+                try {
+                    conn.rollback();
+                } catch (SQLException rbEx) {
+                    log.error("Complete rollback failed", rbEx);
+                }
+            }
+            throw new DatabaseOperationException("Transaction with Savepoint failed completely", e);
+        } finally {
+            if (conn != null) {
+                try {
+                    conn.setAutoCommit(true);
+                    conn.close();
+                } catch (SQLException closeEx) {
+                    log.warn("Failed closing connection after savepoint test", closeEx);
+                }
+            }
+        }
+    }
+
     @Override
     public void deleteById(Long id) {
         String sql = "DELETE FROM media_items WHERE id = ?";
@@ -151,7 +309,7 @@ public class JdbcMediaDao implements GenericDatabaseOperations<Product, Long> {
     }
 
     private void populatePreparedStatement(PreparedStatement ps, Product product) throws SQLException {
-        ps.setString(1, product.getTitle());
+        ps.setString(1, product.getTitle() != null ? product.getTitle() : "Untitled");
         ps.setString(2, product.getMediaType() != null ? product.getMediaType().name() : "MOVIE");
         ps.setString(3, product.getCategory());
         ps.setString(4, product.getDirector());

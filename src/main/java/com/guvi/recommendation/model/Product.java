@@ -114,7 +114,7 @@ public class Product {
                    String description, String director, String actor) {
         this();
         this.title = title;
-        this.mediaType = "SERIES".equalsIgnoreCase(mediaTypeStr) ? MediaType.WEB_SERIES : MediaType.MOVIE;
+        this.mediaType = ("SERIES".equalsIgnoreCase(mediaTypeStr) || "WEB_SERIES".equalsIgnoreCase(mediaTypeStr)) ? MediaType.WEB_SERIES : MediaType.MOVIE;
         this.category = category;
         if (category != null) this.genres.add(category);
         this.rating = rating;

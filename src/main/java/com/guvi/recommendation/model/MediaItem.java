@@ -4,10 +4,11 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * OOP Core: Abstract Base Class demonstrating Inheritance, Abstraction, and Polymorphism.
- * Subclasses: Movie and WebSeries override abstract methods with polymorphic behavior.
+ * OOP Core: Sealed Abstract Base Class demonstrating Inheritance, Abstraction, Polymorphism,
+ * and Java 17/21 Sealed Class Hierarchy with Pattern Matching support.
+ * Subclasses: Movie and WebSeries are the only permitted implementations.
  */
-public abstract class MediaItem {
+public abstract sealed class MediaItem permits Movie, WebSeries {
 
     protected Long id;
     protected String title;
@@ -71,6 +72,24 @@ public abstract class MediaItem {
      * Polymorphic runtime formatting.
      */
     public abstract String formatRuntimeSummary();
+
+    // ==========================================
+    // MODERN JAVA PATTERN MATCHING WITH SEALED TYPES
+    // ==========================================
+
+    /**
+     * Pattern matching switch expression over sealed hierarchy (Java 17/21).
+     * No default clause required due to compiler-enforced exhaustiveness.
+     */
+    public static String describeMediaItemPattern(MediaItem item) {
+        if (item == null) {
+            return "Unknown Media (null)";
+        }
+        return switch (item) {
+            case Movie m -> "Feature Film: " + m.getTitle() + " (" + m.formatRuntimeSummary() + ") directed by " + m.getDirector();
+            case WebSeries s -> "Series: " + s.getTitle() + " (" + s.getSeasonsCount() + " seasons, " + s.getTotalEpisodes() + " episodes)";
+        };
+    }
 
     // ==========================================
     // CONCRETE LOGIC (Code reuse through Inheritance)

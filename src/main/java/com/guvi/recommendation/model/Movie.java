@@ -3,10 +3,11 @@ package com.guvi.recommendation.model;
 import java.util.List;
 
 /**
- * OOP Inheritance: Movie extends MediaItem.
+ * OOP Inheritance & Sealed Hierarchy:
+ * Movie is a final implementation of sealed MediaItem.
  * Demonstrates Polymorphism by overriding abstract methods from MediaItem.
  */
-public class Movie extends MediaItem {
+public final class Movie extends MediaItem {
 
     private Integer durationMinutes;
 

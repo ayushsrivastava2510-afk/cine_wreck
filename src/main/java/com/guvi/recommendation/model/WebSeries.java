@@ -3,10 +3,11 @@ package com.guvi.recommendation.model;
 import java.util.List;
 
 /**
- * OOP Inheritance: WebSeries extends MediaItem.
+ * OOP Inheritance & Sealed Hierarchy:
+ * WebSeries is a final implementation of sealed MediaItem.
  * Demonstrates Polymorphism by overriding abstract methods from MediaItem.
  */
-public class WebSeries extends MediaItem {
+public final class WebSeries extends MediaItem {
 
     private Integer seasonsCount;
     private Integer totalEpisodes;
