@@ -1,0 +1,640 @@
+/* ==========================================================================
+   CineWreck - Premium Red & Black Gradient Cinematic Design System
+   ========================================================================== */
+
+:root {
+  /* Core Red & Black Gradient Palette */
+  --bg-app: #080709;
+  --bg-gradient-top: #36050b;
+  --bg-gradient-mid: #140306;
+  --bg-gradient-bot: #080709;
+
+  --surface: #140e12;
+  --surface-card: linear-gradient(145deg, #1a0f14 0%, #0e080b 100%);
+  --surface-subtle: #1f1217;
+  --surface-hover: #26141c;
+  
+  --border-color: rgba(229, 9, 20, 0.22);
+  --border-hover: rgba(229, 9, 20, 0.6);
+  --border-subtle: rgba(255, 255, 255, 0.08);
+
+  /* Typography */
+  --text-main: #f8fafc;
+  --text-secondary: #9ca3af;
+  --text-light: #64748b;
+  --text-red: #ff4d5a;
+  --text-red-muted: #ff8a95;
+
+  /* Red Accents & Gradients */
+  --red-primary: #e50914;
+  --red-secondary: #b20710;
+  --red-dark: #7a030a;
+  --red-accent: #ff1f30;
+  --red-glow: rgba(229, 9, 20, 0.45);
+  --red-glass: rgba(229, 9, 20, 0.12);
+  --red-gradient-btn: linear-gradient(135deg, #e50914 0%, #9b040d 100%);
+  --red-gradient-btn-hover: linear-gradient(135deg, #ff2333 0%, #b80510 100%);
+
+  /* Functional Status Colors */
+  --color-gold: #fbbf24;
+  --color-gold-bg: rgba(251, 191, 36, 0.12);
+  --color-green: #34d399;
+  --color-green-bg: rgba(52, 211, 153, 0.12);
+
+  /* Shadows & Glows */
+  --shadow-subtle: 0 4px 20px rgba(0, 0, 0, 0.6);
+  --shadow-card: 0 8px 30px rgba(0, 0, 0, 0.7);
+  --shadow-hover: 0 12px 35px rgba(229, 9, 20, 0.25);
+  --shadow-red-glow: 0 0 25px rgba(229, 9, 20, 0.35);
+}
+
+/* Base Body with Red & Black Gradient Mesh */
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg-app);
+  background-image: 
+    radial-gradient(circle at 50% -8%, #4a070f 0%, #1e0408 35%, transparent 75%),
+    radial-gradient(circle at 10% 25%, rgba(180, 7, 16, 0.15) 0%, transparent 40%),
+    radial-gradient(circle at 90% 65%, rgba(122, 3, 10, 0.18) 0%, transparent 45%),
+    linear-gradient(180deg, #0e0305 0%, #080608 50%, #050406 100%);
+  background-attachment: fixed;
+  color: var(--text-main);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0709;
+}
+::-webkit-scrollbar-thumb {
+  background: #3d0e15;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--red-primary);
+}
+
+/* Cinematic Navbar with Red Accent Underline */
+.app-navbar {
+  background: rgba(13, 8, 11, 0.88);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border-color);
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.7), 0 1px 0 rgba(229, 9, 20, 0.3);
+  padding: 14px 28px;
+}
+
+.brand-title {
+  font-size: 1.22rem;
+  font-weight: 800;
+  letter-spacing: -0.4px;
+  background: linear-gradient(135deg, #ffffff 30%, #ff4d5a 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.brand-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: var(--red-primary);
+  display: inline-block;
+  margin-right: 8px;
+  box-shadow: 0 0 12px var(--red-primary), 0 0 4px #ff6b76;
+}
+
+.brand-badge {
+  background: linear-gradient(135deg, rgba(229, 9, 20, 0.2), rgba(229, 9, 20, 0.05));
+  border: 1px solid rgba(229, 9, 20, 0.4);
+  color: #ff8a95;
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 20px;
+  letter-spacing: 0.3px;
+}
+
+/* Glassmorphic Pill View Toggle */
+.pill-toggle-container {
+  background: rgba(22, 13, 17, 0.95);
+  padding: 4px;
+  border-radius: 30px;
+  display: inline-flex;
+  border: 1px solid var(--border-color);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.pill-toggle-btn {
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 6px 18px;
+  border-radius: 24px;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  cursor: pointer;
+}
+
+.pill-toggle-btn:hover {
+  color: #ffffff;
+}
+
+.pill-toggle-btn.active {
+  background: var(--red-gradient-btn);
+  color: #ffffff;
+  box-shadow: 0 2px 14px rgba(229, 9, 20, 0.45);
+}
+
+/* Red & Black Minimalist Cards */
+.minimal-card {
+  background: linear-gradient(145deg, #170e12 0%, #0d070a 100%);
+  border: 1px solid var(--border-color);
+  border-radius: 18px;
+  box-shadow: var(--shadow-card);
+  transition: all 0.25s ease;
+  color: var(--text-main);
+}
+
+.minimal-card:hover {
+  border-color: var(--border-hover);
+  box-shadow: var(--shadow-hover);
+}
+
+/* User Persona Avatar */
+.persona-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--red-primary);
+  box-shadow: 0 0 14px rgba(229, 9, 20, 0.35);
+}
+
+/* Navigation Tabs */
+.minimal-tab-btn {
+  background: rgba(22, 13, 17, 0.8);
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 9px 20px;
+  border-radius: 12px;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.minimal-tab-btn:hover {
+  color: #ffffff;
+  border-color: rgba(229, 9, 20, 0.4);
+}
+
+.minimal-tab-btn.active {
+  background: var(--red-gradient-btn);
+  color: #ffffff;
+  border-color: var(--red-primary);
+  box-shadow: 0 4px 16px rgba(229, 9, 20, 0.35);
+}
+
+/* Recommendation Media Cards */
+.rec-card {
+  background: linear-gradient(145deg, #180f13 0%, #0c0709 100%);
+  border: 1px solid var(--border-color);
+  border-radius: 18px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  box-shadow: var(--shadow-card);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.rec-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 35px rgba(229, 9, 20, 0.22), 0 0 15px rgba(229, 9, 20, 0.15);
+  border-color: var(--border-hover);
+}
+
+.rec-img-wrapper {
+  height: 200px;
+  position: relative;
+  background: #090608;
+  overflow: hidden;
+}
+
+.rec-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.rec-card:hover .rec-img-wrapper img {
+  transform: scale(1.04);
+}
+
+/* Red Gradient Match Badge */
+.pastel-match-badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: var(--red-gradient-btn);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.78rem;
+  padding: 4px 12px;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(229, 9, 20, 0.5);
+  letter-spacing: 0.2px;
+}
+
+.pastel-algo-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 20px;
+  letter-spacing: 0.3px;
+  background: rgba(10, 6, 8, 0.88);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(229, 9, 20, 0.3);
+  color: #f1f5f9;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+/* Explainable AI Reason Box in Translucent Crimson */
+.pastel-reason-box {
+  background: linear-gradient(135deg, rgba(229, 9, 20, 0.12) 0%, rgba(26, 7, 11, 0.6) 100%);
+  border: 1px solid rgba(229, 9, 20, 0.32);
+  border-radius: 10px;
+  padding: 8px 12px;
+  font-size: 0.78rem;
+  color: #ff9ca4;
+  margin: 10px 0;
+  line-height: 1.4;
+}
+
+.pastel-tag {
+  background: rgba(255, 255, 255, 0.06);
+  color: #d1d5db;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 0.72rem;
+  padding: 3px 9px;
+  border-radius: 12px;
+  font-weight: 500;
+}
+
+/* Red & Black Action Buttons */
+.btn-pastel-primary {
+  background: var(--red-gradient-btn);
+  color: #ffffff;
+  border: 1px solid rgba(255, 80, 90, 0.4);
+  font-size: 0.84rem;
+  font-weight: 600;
+  padding: 7px 16px;
+  border-radius: 20px;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 14px rgba(229, 9, 20, 0.35);
+  cursor: pointer;
+}
+.btn-pastel-primary:hover {
+  background: var(--red-gradient-btn-hover);
+  color: #ffffff;
+  box-shadow: 0 6px 20px rgba(229, 9, 20, 0.55);
+  transform: translateY(-1px);
+}
+
+.btn-pastel-buy {
+  background: linear-gradient(135deg, #36060c 0%, #1c0307 100%);
+  color: #ff6b76;
+  border: 1px solid rgba(229, 9, 20, 0.5);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 20px;
+  transition: all 0.2s ease;
+}
+.btn-pastel-buy:hover {
+  background: linear-gradient(135deg, #4d0a13 0%, #29050b 100%);
+  color: #ffffff;
+  border-color: var(--red-primary);
+}
+
+.btn-pastel-rate {
+  background: rgba(251, 191, 36, 0.12);
+  color: #fbbf24;
+  border: 1px solid rgba(251, 191, 36, 0.3);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 20px;
+  transition: all 0.2s ease;
+}
+.btn-pastel-rate:hover {
+  background: rgba(251, 191, 36, 0.22);
+  color: #fef08a;
+}
+
+.btn-pastel-view {
+  background: rgba(255, 255, 255, 0.08);
+  color: #e2e8f0;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 20px;
+  transition: all 0.2s ease;
+}
+.btn-pastel-view:hover {
+  background: rgba(229, 9, 20, 0.2);
+  color: #ff8a95;
+  border-color: rgba(229, 9, 20, 0.4);
+}
+
+/* KPI Cards */
+.kpi-pastel-card {
+  background: linear-gradient(145deg, #180e12 0%, #0d070a 100%);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  padding: 16px;
+  text-align: center;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+  box-shadow: var(--shadow-subtle);
+}
+.kpi-pastel-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--border-hover);
+}
+.kpi-pastel-val {
+  font-size: 1.65rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  color: #ffffff;
+}
+.kpi-pastel-lbl {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+/* AI Diagnostics Suggestions Card */
+.pastel-suggestion-card {
+  background: rgba(26, 12, 16, 0.7);
+  border-left: 3px solid var(--red-primary);
+  border-radius: 0 10px 10px 0;
+  padding: 10px 14px;
+  margin-bottom: 8px;
+  font-size: 0.83rem;
+  color: var(--text-main);
+  line-height: 1.45;
+  border-top: 1px solid rgba(229, 9, 20, 0.15);
+  border-right: 1px solid rgba(229, 9, 20, 0.15);
+  border-bottom: 1px solid rgba(229, 9, 20, 0.15);
+}
+
+/* Form Controls & Dropdown Selects in Dark Red/Black */
+.form-range::-webkit-slider-thumb {
+  background-color: var(--red-primary);
+  box-shadow: 0 0 10px var(--red-primary);
+}
+.form-range::-moz-range-thumb {
+  background-color: var(--red-primary);
+  box-shadow: 0 0 10px var(--red-primary);
+}
+.form-control, .form-select {
+  border-color: var(--border-color);
+  border-radius: 10px;
+  font-size: 0.85rem;
+  background-color: #170d11;
+  color: #f1f5f9;
+}
+.form-control:focus, .form-select:focus {
+  border-color: var(--red-primary);
+  background-color: #1c1015;
+  color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(229, 9, 20, 0.28);
+}
+.form-select option {
+  background-color: #140b0e;
+  color: #f8fafc;
+}
+
+/* Ghost / Reset buttons */
+.btn-theme-ghost {
+  background: rgba(255, 255, 255, 0.08);
+  color: #e2e8f0;
+  border: 1px solid rgba(229, 9, 20, 0.3);
+  border-radius: 20px;
+  font-size: 0.82rem;
+  padding: 5px 14px;
+  transition: all 0.2s ease;
+}
+.btn-theme-ghost:hover {
+  background: rgba(229, 9, 20, 0.2);
+  color: #ffffff;
+  border-color: var(--red-primary);
+}
+
+/* Star rating */
+.star-rating i {
+  color: #fbbf24;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+.star-rating i:hover {
+  transform: scale(1.15);
+}
+
+/* Dark Red Toast */
+.pastel-toast {
+  background: linear-gradient(135deg, #24050a 0%, #100305 100%) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(229, 9, 20, 0.45) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8), 0 0 15px rgba(229, 9, 20, 0.3) !important;
+}
+
+/* Modals with Dark Glass & Red Accents */
+.modal-content {
+  background: linear-gradient(145deg, #180e12 0%, #0d070a 100%);
+  border: 1px solid rgba(229, 9, 20, 0.35);
+  border-radius: 20px;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.8), 0 0 30px rgba(229, 9, 20, 0.2);
+  color: #f8fafc;
+}
+
+.btn-close {
+  filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+/* IMDb Gold Badge */
+.imdb-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: #f5c518;
+  color: #000000;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+.imdb-badge:hover {
+  transform: translateY(-1px);
+  color: #000000;
+  opacity: 0.9;
+}
+.imdb-badge i {
+  font-size: 0.92rem;
+}
+
+/* Table styling for Dark Red & Black Theme */
+.table {
+  color: var(--text-main);
+}
+.table > :not(caption) > * > * {
+  background-color: transparent;
+  color: var(--text-main);
+}
+
+/* ==========================================================================
+   Horizontal Sliding Columns & Netflix-Style Carousels
+   ========================================================================== */
+
+.slider-section {
+  position: relative;
+  margin-bottom: 2.25rem;
+}
+
+.slider-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.9rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.slider-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.slider-subtitle {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  margin-bottom: 0;
+}
+
+.slider-controls {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.slider-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(22, 6, 10, 0.9);
+  border: 1px solid rgba(229, 9, 20, 0.35);
+  color: #f1f5f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+}
+
+.slider-btn:hover {
+  background: var(--red-primary);
+  border-color: #ff3344;
+  color: #ffffff;
+  box-shadow: 0 0 15px rgba(229, 9, 20, 0.6);
+  transform: scale(1.08);
+}
+
+.slider-btn:active {
+  transform: scale(0.95);
+}
+
+/* Sliding Row Container */
+.sliding-row-wrapper {
+  position: relative;
+}
+
+.sliding-row {
+  display: flex;
+  gap: 1.2rem;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  padding: 0.5rem 0.25rem 1.25rem 0.25rem;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(229, 9, 20, 0.45) rgba(14, 6, 9, 0.7);
+}
+
+.sliding-row::-webkit-scrollbar {
+  height: 6px;
+}
+
+.sliding-row::-webkit-scrollbar-track {
+  background: rgba(14, 6, 9, 0.7);
+  border-radius: 4px;
+}
+
+.sliding-row::-webkit-scrollbar-thumb {
+  background: rgba(229, 9, 20, 0.4);
+  border-radius: 4px;
+}
+
+.sliding-row::-webkit-scrollbar-thumb:hover {
+  background: var(--red-primary);
+}
+
+.sliding-card {
+  flex: 0 0 265px;
+  max-width: 265px;
+  scroll-snap-align: start;
+}
+
+/* Watchlist DNA Bar */
+.watchlist-dna-card {
+  background: linear-gradient(135deg, rgba(38, 5, 11, 0.8) 0%, rgba(18, 4, 7, 0.9) 100%);
+  border: 1px solid rgba(229, 9, 20, 0.35);
+  border-radius: 16px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.dna-chip {
+  background: rgba(14, 5, 8, 0.85);
+  border: 1px solid rgba(229, 9, 20, 0.25);
+  border-radius: 20px;
+  padding: 4px 12px;
+  font-size: 0.74rem;
+  color: #e2e8f0;
+  display: inline-flex;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
